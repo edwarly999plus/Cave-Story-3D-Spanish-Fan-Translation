@@ -5,51 +5,45 @@
 <MSG<TUR
 Sin arma.<WAI9999<END
 #1001
-<MSG<TURSERPIENTE
-¡Dispara a través de las paredes!
-Fabricada por Chaba en la Tienda
-del Laberinto.<WAI9999<END
+<MSG<TUR- Serpiente -
+Penetra a través de las paredes.
+Hecha por Chaba en el Laberinto.<WAI9999<END
 #1002
-<MSG<TURESTRELLA POLAR
-Tu primera arma.
-Lleva la marca de la Estrella
-del Norte.<WAI9999<END
+<MSG<TUR- Estrella Polar -
+El arma más básica.
+Posee la marca de Polaris.
+<WAI9999<END
 #1003
-<MSG<TURBOLA DE FUEGO
-Sus proyectiles rebotan en el
-suelo. Muy útil en pendientes.<WAI9999<END
+<MSG<TUR- Bola de fuego -
+Rebota en el suelo.
+Muy útil en pendientes.<WAI9999<END
 #1004
-<MSG<TURAMETRALLADORA
-Un arma de fuego muy rápida.
-Su munición se recarga poco a poco.<WAI9999<END
+<MSG<TUR- Ametralladora -
+Un arma automática de fuego rápido.
+Se recarga automáticamente con el tiempo.<WAI9999<END
 #1005
-<MSG<TURLANZAMISILES
-Arma de largo alcance que hace
-MUCHO daño. Desventaja: munición
-limitada.<WAI9999<END
+<MSG<TUR- Lanzamisiles -
+Gran alcance y daño.
+Sin embargo, su munición es limitada.<WAI9999<END
 #1007
-<MSG<TURBURBUJERO
-Encontrada en la chimenea de la
-Sala de Reuniones. Úsala como
-quieras.<WAI9999<END
+<MSG<TUR- Burbuja -
+Encontrado en una hoguera.
+El uso que le des depende de ti.<WAI9999<END
 #1009
-<MSG<TURESPADA
-Un proyectil de un solo golpe.
-Contiene el espíritu de King.<WAI9999<END
+<MSG<TUR- Espada -
+Un arma de gran potencial.
+El alma de King descansa en su interior.<WAI9999<END
 #1010
-<MSG<TURSUPER LANZAMISILES
-Una mejora seria del misil.
-Rápido y letal.<WAI9999<END
-
+<MSG<TUR- Súper Misil -
+Un exuberante tipo de misil.
+Su aceleración no tiene rival.<WAI9999<END
 #1012
-<MSG<TURNEMESIS
-El rayo de la Diosa.
-El Nivel 1 hace el mayor daño.<WAI9999<END
+<MSG<TUR- Némesis -
+Relámpago de la Diosa.
+Para jugadores avanzados.<WAI9999<END
 #1013
-<MSG<TURSPUR
-Mantén el botón de disparo para
-aumentar la potencia de esta
-Estrella Polar modificada.<WAI9999<END
+<MSG<TUR- Spur -
+Aguanta el botón para disparar un láser.<WAI9999<END
 
 #1100
 <MSG<TUR
