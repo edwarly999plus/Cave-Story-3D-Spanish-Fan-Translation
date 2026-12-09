@@ -1,0 +1,2 @@
+*.sjs text linguist-language=TypeScript
+*index.html linguist-vendored
