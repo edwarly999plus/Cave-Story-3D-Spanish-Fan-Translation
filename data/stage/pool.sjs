@@ -1,4 +1,3 @@
-
 #0090
 <MNA<FLJ0341:0095<CMU0009<FAI0000<END
 #0091
@@ -31,16 +30,19 @@
 
 #0200
 <KEY<MSG
-Sue?<NOD<CLR
-Yeah, Sue!<NOD<CLR
-That cute girl who's always hiding
-inside Arthur's house?<NOD
-She recently came to Mimiga Village.<NOD
-She fell into the reservoir there.<NOD
-I don't think she's very fond of us.<NOD
-It seems like she hates everyone 
-in the village, but she's a Mimiga,<NOD
-same as the rest of us...<NOD<END
+¿Sue?<NOD<CLR
+¡Sí, Sue!<NOD<CLR
+¿Esa chica linda que siempre
+se esconde dentro de la casa
+de Arthur?<NOD
+Llegó hace poco a la Aldea
+Mimiga.<NOD
+Se cayó en el embalse de allí.<NOD
+No creo que le gustemos mucho.<NOD
+Parece que odia a todos en
+la aldea, pero es una Mimiga,<NOD
+igual que el resto de
+nosotros...<NOD<END
 
 #0300
 <PRI
@@ -48,8 +50,8 @@ same as the rest of us...<NOD<END
 
 <DNP0300
 <MSG
-Something shines brightly...<NOD<CLR<CMU0010<GIT1004<IT+0004
-Obtained the Silver Locket.<WAI0160<NOD<CNP0402:0060:0000<CLO
+Algo brilla con fuerza...<NOD<CLR<CMU0010<GIT1004<IT+0004
+Obtuviste el =Colgante de Plata=.<WAI0160<NOD<CNP0402:0060:0000<CLO
 <RMU<END
 
 
@@ -57,7 +59,7 @@ Obtained the Silver Locket.<WAI0160<NOD<CNP0402:0060:0000<CLO
 <FLJ0370:0401<END
 #0401
 <KEY<MYD0002<DNP0400<MSG<FAC0006
-Waaaaaa!<NOD<CLO
+¡Waaaaaa!<NOD<CLO
 <ANP0402:0006:0002<WAI0078<DNP0402<FL+0371<END
 #0402
 
@@ -67,4 +69,3 @@ Waaaaaa!<NOD<CLO
 <ANP0410:0011:0002<WAI0150
 <FAI0001<WAI0100
 <SMC<DNP0410<WAI0050<CMU0028<END
-

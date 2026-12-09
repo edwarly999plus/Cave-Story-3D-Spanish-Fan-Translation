@@ -10,7 +10,7 @@
 <MNA<CMU0008<FAI0004<END
 
 #0095
-<CMU0008<FAI0001<0CE<END
+<CMU0008<FAI0001<END
 
 #0100
 <PRI<FAO0000<TRA0012:0095:0064:0036
@@ -19,94 +19,80 @@
 
 #0200
 <KEY<FLJ1640:0201<FL+1640<SOU0022<CNP0200:0021:0000
-<MSG
-Opened the treasure chest.<NOD<GIT0002<AM+0002:0000<CLR<CMU0010
-Obtained the Polar Star.<WAI0160<NOD<GIT0000<CLO<RMU
-<0CS<MSG
-Someone's transmission...<NOD<FAO0004<TRA0018:0501:0002:0000
+<MSGAbriste el cofre.<NOD<GIT0002<AM+0002:0000<CLR
+<CMU0010¡Conseguiste la =Estrella Polar=!<WAI0160<NOD<GIT0000<CLO<RMU
+<MSGDesde algún lugar,
+una transmisión...<FAO0004<NOD<TRA0018:0501:0002:0000
 
 #0201
-<PRI<MSG
-It's empty.<NOD<END
+<PRI<MSGVacío.<NOD<END
 
 #0210
 
 
 #0300
-<KEY<MSG
-ZZZzzz...zzz...<NOD<END
+<KEY<MSG*ronquido*<NOD<END
 
 #0301
 <FLJ1644:0303
-<KEY<MSG
-Did you happen to see the gun I made?<NOD
-Someone pilfered it while I slept.<NOD
-I should have just slept with the thing
-in my chest pocket, had I known that
-was going to be the case...<NOD<AMJ0002:0302<CLR
-That gun<NOD it wasn't even complete yet.<NOD
-With a little more work put in, it would
-have become an incredibly powerful gun.<NOD<CLR
-Such a shame...<NOD<END
+<KEY<MSG¿No habrás visto por casualidad la
+pistola que hice?<NOD
+¡Alguien me la robó mientras
+dormía!<NOD
+Maldita sea, debería haberla
+guardado en mi bolsillo antes
+de echarme la siesta...<NOD<AMJ0002:0302<CLR¡Aún no estaba terminada!<NOD
+Un poco más de trabajo y habría
+podido convertirla en un arma
+increíble.<NOD<CLR
+Ah, vaya por Dios...<NOD<END
 
 #0302
 <KEY<MSG<CMU0000<MYB0002
-Wait!!<NOD<CLR
-That's MY gun!!<NOD<CLR<GIT0002
-Why do you have it?!
-I didn't make it for you!<NOD<CLR
-Give it back!!<NOD<CLR<CNP0210:0150:0012<WAI0012<GIT0000<HMC
-Polar Star was confiscated...<NOD<CLR
-Hmph!<NOD
-You've apparently put a significant
-amount of wear on it.<NOD<CLR
-.....<NOD<CLR
-I...<NOD I was raised to believe that weapons
-should always be constructed
-by oneself.<NOD
-And I always thought those who fight
-with a firearm created by another
-person are all fools!<NOD 
-Growing overconfident with powers
-that were never their own to
-begin with...<NOD
-...Then blaming their own shortcomings
-on the equipment they use.<NOD<CLR
-Fools!<NOD<CLR
-<CMU0008Still...<WAI0050<CLR
-But now, seeing my gun used by you,
-with your hands, I am so very
-incredibly touched...<NOD
-To use an incomplete gun, such as the
-Polar Star, to this degree...<NOD<CLR
-Hmm...<NOD<CLR
-Pardon my rantings.<NOD<CLR
-How about this,<NOD I'll give it to you--<NOD<CLR<CMU0000<FAO0001
-After it's completed, of course!<NOD<CLO
+¡¡HEY!!<NOD<CLR¡¿No es ÉSA mi pistola?!<NOD<CLR<GIT0002¡¿Qué ESTÁS haciendo con ella?!
+¡No la hice para ti!<NOD<CLR¡Devuélvemela!<NOD<CLR<CNP0210:0150:0012<WAI0012<GIT0000<HMC
+=Estrella Polar= devuelta...<NOD<CLR¡Pah!<NOD
+Veo que le has estado dando
+un buen uso a mi pistola.<NOD<CLR
+.....<NOD<CLR¿Sabes?<NOD
+Siempre he creído que las
+armas que uno usa deben estar
+hechos por uno mismo.<NOD
+Aquél que lucha con el arma de
+otro y considera esa fuerza
+la suya es un necio.<NOD
+Aquél que le echa la culpa a las
+armas por lo que su propio poder
+no puede conseguir es un estúpido.<NOD<CLR
+<CMU0008Sin embargo...<WAI0050<CLRCuando veo ante mí esta arma que
+has usado tan exaustivamente,
+se me saltan las lágrimas.<NOD
+Pensar que has podido darle tal
+uso incluso estando el arma sin
+terminar...<NOD<CLR
+Hahhh...<NOD<CLRTe pido perdón por mi enfado.<NOD<CLRPuedes quedarte el arma.<NOD<CMU0000<FAO0001
+Cuando la haya terminado,
+por supuesto.<NOD<CLO
 <WAI0150<FAI0001
 <FLA<WAI0050<TAM0002:0013:0000<FL+1644<FL+0303<MSG
-<CMU0010<MSG<GIT0013
-The Polar Star is now the Spur!<SMC<DNP0210<WAI0160<NOD<CMU0008<END
+<CMU0010<MSG<GIT0013¡La =Estrella Polar= se ha
+convertido en la =Spur=!<SMC<DNP0210<WAI0160<NOD<CMU0008<END
 
 #0303
-<KEY<MSG
-There remains a very delicate balance 
-in this world...<NOD<CLR
-Between those who create and those
-who will experience the creations
-of others.<NOD<CLR
-I can't say that I wasn't aware of this.
-However, I had never experienced it.<NOD<CLR 
-Now, thanks to you, I finally have.<NOD<CLR 
-As long as there is someone who will
-appreciate the work involved in
-creation, the effort is time well spent.<NOD 
-To this end, I will continue to create
-for as long as I can.<NOD<END
-
+<KEY<MSGEn este mundo, existe un balance
+entre aquellos que son creadores
+y aquellos que son usuarios.<NOD<CLREso ya lo sabía, por supuesto,
+pero necesité tu ayuda para
+comprenderlo.<NOD
+De ahora en adelante, me dedicaré
+exclusivamente a la creación.<NOD
+La labor implicada se convierte en
+placer cuando sabes que hay gente
+que disfruta de tu obra al máximo.<NOD<END
 
 #0310
 <KEY<MSG<TUR
-"Out."<NOD<END
+"Fuera."<NOD<END
+
 
 

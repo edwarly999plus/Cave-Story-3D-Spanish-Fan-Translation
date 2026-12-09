@@ -22,11 +22,13 @@
 #0102
 <KEY<FLJ0524:0103
 <MSG
-A teleporter.<NOD<CLR
-It's use seems to be suspended...<NOD<END
+Un teletransportador.<NOD<CLR
+Parece que su uso está
+suspendido...<NOD<END
 #0103
 <PRI<MSG
-Teleport to the Plantation?<YNJ0000<CLO
+¿Teletransportarte a la
+Plantación?<YNJ0000<CLO
 <KEY<CNP0300:0111:0002<HMC<WAI0060<ANP0102:0001:0000
 <WAI0100<FAO0004<TRA0061:0099:0007:0013
 
@@ -41,88 +43,94 @@ Teleport to the Plantation?<YNJ0000<CLO
 <FL+0520<SOU0011<DNP0101
 <WAI0050<MYD0002<MOV0006:0010
 <CMU0010<MSG<FAC0010
-All right!<WAI0160<NOD<CMU0008<CLR
-You did well, boy!<NOD
-Just one look and I knew--<NOD
-I knew you could do it!<NOD<CLR
+¡Muy bien!<WAI0160<NOD<CMU0008<CLR
+¡Lo hiciste bien, muchacho!<NOD
+Con solo un vistazo supe--<NOD
+¡Supe que podías hacerlo!<NOD<CLR
 .....<NOD
 <CLR
 Um...<NOD
-My name is Kazuma Sakamoto.<NOD
-But please call me Kazuma.<NOD<CLR
-Luckily, I was able to escape
-from the Doctor, but then...<NOD
-I was teleported here.<NOD
-It felt like I was about to die
-of total starvation...<NOD
-You're a real life saver!<NOD<CLR
-By the way...<NOD<CLR
-Have you heard of a place
-called Mimiga Village?<NOD<CLR
-...Sue?<NOD<CLR
-You know Sue?!<NOD<CLR
-I see...<NOD
-So, you've come to get me
-in place of Sue.<NOD<CLR
-I understand.<NOD
-Let's go!
-Take me to the village!<NOD<SOU0043<ANP0102:0001:0000<WAI0030<ANP0210:0000:0002<CLR
+Me llamo Kazuma Sakamoto.<NOD
+Pero, por favor, llámame
+Kazuma.<NOD<CLR
+Por suerte, pude escapar
+del Doctor, pero entonces...<NOD
+Fui teletransportado aquí.<NOD
+Sentí que iba a morir de
+hambre...<NOD
+¡Eres un verdadero
+salvador!<NOD<CLR
+Por cierto...<NOD<CLR
+¿Has oído de un lugar
+llamado Aldea Mimiga?<NOD<CLR
+...¿Sue?<NOD<CLR
+¡¿Conoces a Sue?!<NOD<CLR
+Ya veo...<NOD
+Así que has venido a
+buscarme en lugar de Sue.<NOD<CLR
+Entiendo.<NOD
+¡Vamos!
+¡Llévame a la aldea!<NOD<SOU0043<ANP0102:0001:0000<WAI0030<ANP0210:0000:0002<CLR
 ?!<NOD<CLO<FAC0000
 <CNP0303:0113:0000<ANP0303:0030:0000<WAI0100
 <FAC0000<MSG<ANP0102:0000:0000<FAC0018
-Is that you, Kazuma?!<NOD<CLR<FAC0010
-Professor Booster!!<NOD
-So you're safe!<NOD<CLR<FAC0018
-Yes, somehow.<NOD<CLO
+¿¡Eres tú, Kazuma!?<NOD<CLR<FAC0010
+¡¡Profesor Booster!!<NOD
+¡Así que estás a salvo!<NOD<CLR<FAC0018
+Sí, de algún modo.<NOD<CLO
 <ANP0303:0003:0000<WAI0040
 <ANP0303:0000:0002<WAI0030
 <ANP0303:0000:0000<WAI0030
 <FAC0000<MSG<FAC0018
-And how's Sue?<NOD
-Is she safe?!<NOD<CLR<FAC0010
-Sue's in Mimiga Village.<NOD
-This boy will get us there.<NOD<CLO
+¿Y cómo está Sue?<NOD
+¡¿Está a salvo?!<NOD<CLR<FAC0010
+Sue está en la Aldea Mimiga.<NOD
+Este muchacho nos llevará allí.<NOD<CLO
 <WAI0020<ANP0210:0000:0000<WAI0010
 <FAC0000<MSG<FAC0018
 Oh...<NOD<CLO
 <ANP0303:0003:0000<WAI0080<ANP0303:0000:0000
 <FAC0000<MSG<FAC0010
-Do you know him?<NOD<CLR<FAC0018
+¿Lo conoces?<NOD<CLR<FAC0018
 .....<NOD<CLR
 No...<NOD<CLR
-<ANP0303:0000:0002Um, actually, we just met.<NOD<CLR
-Anyway, let's hurry and get
-to Sue's location.<NOD
-The Doctor has started to
-gather the Mimiga.<NOD
-It appears he's taken 
-notice of the red flowers.<NOD<CLR<FAC0010
-But, Sue is a...<NOD<CLR
-Will the red flowers work on
-Sue as well?<NOD
-Just like the others?<NOD<CLR<FAC0018
+<ANP0303:0000:0002Um, en realidad,
+acabamos de conocernos.<NOD<CLR
+Como sea, date prisa y
+vamos a la ubicación de Sue.<NOD
+El Doctor ha empezado a
+reunir a los Mimiga.<NOD
+Parece que se ha dado
+cuenta de las flores rojas.<NOD<CLR<FAC0010
+Pero, Sue es una...<NOD<CLR
+¿Funcionarán las flores
+rojas también en Sue?<NOD
+¿Igual que en los demás?<NOD<CLR<FAC0018
 Kazuma.<NOD<CLR
-The Doctor has commenced
-snatching the Mimiga.<NOD
-Do you understand what 
-this means?<NOD<CLR<FAC0010<CMU0000
-...So the Doctor and the war?<NOD<CLO<FAC0000
+El Doctor ha comenzado a
+llevarse a los Mimiga.<NOD
+¿Entiendes lo que esto
+significa?<NOD<CLR<FAC0010<CMU0000
+...¿Entonces el Doctor y la
+guerra?<NOD<CLO<FAC0000
 <ANP0303:0003:0002<WAI0032
 <ANP0303:0000:0002
 <MSG<FAC0018
-That's right.<NOD<CMU0008
-And now we're the only ones
-who can stop him.<NOD<CLR<FAC0010
-But how are we going to 
-stop the Doctor?<NOD<CLR<FAC0018
-I have an idea.<NOD
-At any rate, let's hurry and
-get back to Sue.<NOD
-We'll discuss when we're there.<NOD<FAC0000<CLO
+Así es.<NOD<CMU0008
+Y ahora somos los únicos
+que pueden detenerlo.<NOD<CLR<FAC0010
+Pero ¿cómo vamos a detener
+al Doctor?<NOD<CLR<FAC0018
+Tengo una idea.<NOD
+En cualquier caso, date
+prisa y volvamos con Sue.<NOD
+Discutiremos cuando
+lleguemos.<NOD<FAC0000<CLO
 <ANP0303:0003:0000<WAI0038
 <MYB0002<WAI0016<MYD0002<ANP0303:0000:0000
 <MSG<FAC0018
-I want you to come, too.<NOD<CLO
+Quiero que vengas tú
+también.<NOD<CLO
 <ANP0303:0005:0000<WAI0020<DNP0303
 <ANP0210:0003:0000<WAI0078
 <ANP0210:0005:0000<WAI0020<DNP0210
@@ -136,12 +144,13 @@ I want you to come, too.<NOD<CLO
 #0210
 #0220
 <KEY<FLJ0524:0221<MSG<TUR
-Use of this teleporter is currently
-suspended.<NOD<END
+El uso de este
+teletransportador está
+suspendido actualmente.<NOD<END
 #0221
 <KEY<MSG<TUR
-Teleportation to Plantation is
-possible.<NOD<END
+El teletransporte a la
+Plantación es posible.<NOD<END
 
 #0300
 #0301
@@ -152,77 +161,84 @@ possible.<NOD<END
 #0500
 <KEY<CMU0021<FAI0004
 <MSG
-Connecting to network.<WAI0050
+Conectando a la red.<WAI0050
 <MSG
-Logged on.<WAI0050
+Sesión iniciada.<WAI0050
 <MSG
-Starting IM chat.<WAI0100<CLR
+Iniciando chat.<WAI0100<CLR
 <MSG
-Kazuma: Sue?<NOD
-Kazuma: are you there?<NOD
-Kazuma: it's me<NOD
-Kazuma: it's Kazuma!<NOD
-Kazuma: I was somehow able to escape,
-but I got lost<NOD
-Kazuma: I'm in a shelter without
-anything inside<NOD
-Kazuma: if you're reading this,
-please answer<NOD<CLR
-Kazuma: ...please?<NOD
+Kazuma: ¿Sue?<NOD
+Kazuma: ¿estás ahí?<NOD
+Kazuma: soy yo<NOD
+Kazuma: ¡soy Kazuma!<NOD
+Kazuma: de algún modo pude
+escapar, pero me perdí<NOD
+Kazuma: estoy en un refugio
+sin nada dentro<NOD
+Kazuma: si estás leyendo esto,
+por favor responde<NOD<CLR
+Kazuma: ...¿por favor?<NOD
 <FAO0004<SK+0005<TRA0013:0091:0010:0008
 
 
 #0501
 <KEY<HMC<CMU0021<FAI0004
 <MSG
-Searching for "Sue".<WAI0150<CLR<MSG
-One "Sue" found.<WAI0150<CLR<MSG
-Kazuma: SUUUUE!<NOD
-Kazuma: answer me<NOD
-Kazuma: they're looking for you
-Kazuma: are you asleep or what?<NOD
-Kazuma: your brother is so lonely...<NOD<FAO0004<SMC<CLO
+Buscando a "Sue".<WAI0150<CLR<MSG
+Una "Sue" encontrada.<WAI0150<CLR<MSG
+Kazuma: ¡SUUUUE!<NOD
+Kazuma: respóndeme<NOD
+Kazuma: te están buscando
+Kazuma: ¿estás dormida o qué?<NOD
+Kazuma: tu hermano está tan
+solo...<NOD<FAO0004<SMC<CLO
 <TRA0090:0095:0014:0009
 
 
 #0502
 <0CS<KEY<HMC<CMU0021<FAI0004
 <MSG
-Kazuma: c'mon Sue!!!<NOD
-Kazuma: type something will you?<NOD
-Kazuma: starving over here...
-Kazuma: I'm so hungry that, that...
-Kazuma: I even ate a cockroach<NOD
-Kazuma: LOL just kidding!!!<NOD<CLR
-Kazuma: but, just so you know, if I get
-to that point I'll do it<NOD<FAO0004<SMC<0CE<TRA0011:0302:0008:0006
+Kazuma: ¡¡¡vamos Sue!!!<NOD
+Kazuma: escribe algo, ¿quieres?<NOD
+Kazuma: muriendo de hambre aquí...
+Kazuma: tengo tanta hambre que,
+que... me comí una cucaracha<NOD
+Kazuma: ¡JAJA! ¡solo bromeo!<NOD<CLR
+Kazuma: pero, para que lo sepas,
+si llego a ese punto lo haré.<NOD<FAO0004<SMC<0CE<TRA0011:0302:0008:0006
 
 
 #0700
 <KEY<FAI0004<MSG
-Kazuma: Sue?<NOD
-Kazuma: is that really you, Sue?<NOD<FAO0004<TRA0024:0701:0002:0000
+Kazuma: ¿Sue?<NOD
+Kazuma: ¿eres realmente tú,
+Sue?<NOD<FAO0004<TRA0024:0701:0002:0000
 #0701
 <KEY<FAI0004<MSG
-Kazuma: the door is jammed and I can't
-get out of here<NOD
-Kazuma: I'm still in a shelter-looking
-sorta room<NOD
-Kazuma: by the way, the code that you
-need to teleport is "Bushlands"<NOD
-Kazuma: try searching from your end<NOD<CLR
-Kazuma: and no, mom isn't with me
-Kazuma: I'm afraid she still might be
-with the Doctor<NOD<CLR
-Kazuma: are any of the flying dragon
-eggs about ready to hatch yet?<NOD<FAO0004<TRA0024:0702:0002:0000
+Kazuma: la puerta está atascada
+y no puedo salir de aquí<NOD
+Kazuma: sigo en una habitación
+tipo refugio<NOD
+Kazuma: por cierto, el código que
+necesitas para teletransportarte
+es "Bushlands"<NOD
+Kazuma: intenta buscar desde
+tu lado<NOD<CLR
+Kazuma: y no, mamá no está
+conmigo
+Kazuma: me temo que sigue con
+el Doctor<NOD<CLR
+Kazuma: ¿hay algún huevo de
+dragón volador casi listo
+para eclosionar?<NOD<FAO0004<TRA0024:0702:0002:0000
 
 #0702
 <0CS<KEY<FAI0004<MSG
-Kazuma: roger that!<NOD
-Kazuma: and do me a favor, bring some
-food back on your wa--<NOD<CLR
+Kazuma: ¡entendido!<NOD
+Kazuma: y hazme un favor, trae
+algo de comida de vuelta
+en tu cami--<NOD<CLR
 <MSG
-User "Sue" has disconnected.<NOD<CLR
+El usuario "Sue" se ha
+desconectado.<NOD<CLR
 Ah...<NOD<FAO0004<0CE<TRA0024:0703:0002:0000
-

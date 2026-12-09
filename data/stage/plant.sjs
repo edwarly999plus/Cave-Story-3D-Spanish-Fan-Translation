@@ -1,4 +1,3 @@
-
 #0090
 <MNA<FLJ0341:0095<CMU0013<FAI0000<END
 #0091
@@ -26,47 +25,52 @@
 
 
 #0105
-<PRI<MSGWant to save?<YNJ0000<SVP<CLR
-Game saved.<NOD<END
+<PRI<MSG¿Quieres guardar?<YNJ0000<SVP<CLR
+Partida guardada.<NOD<END
 
 #0106
 <PRI<LI+1000<SOU0020<AE+<MSG
-Life replenished.<NOD<END
+Vida restaurada.<NOD<END
 
 #0200
 <KEY<MSG
-This is the farm where we grow flowers.<NOD
-My job is to protect this farm...<NOD<CLR
-To us Mimiga these flowers are a 
-precious source of food.<NOD<CLR
-But not the red flowers.<NOD<CLR
-I heard that if we eat red flowers our
-blood pressure skyrockets and we'll
-die in an instant!<NOD<CLR
-Fortunately, on this farm we don't grow
-those vile red flowers.<NOD<END
+Esta es la granja donde
+cultivamos flores.<NOD
+Mi trabajo es proteger esta
+granja...<NOD<CLR
+Para nosotros los Mimiga, estas
+flores son una fuente preciada
+de alimento.<NOD<CLR
+Pero no las flores rojas.<NOD<CLR
+Escuché que si comemos flores
+rojas, nuestra presión se
+dispara y morimos al instante.<NOD<CLR
+Por suerte, en esta granja no
+cultivamos esas flores rojas
+tan malas.<NOD<END
 
 
 #0220
 <KEY<FLJ1020:0221<MSG
-It's a sprinkler.<NOD<END
+Es un aspersor.<NOD<END
 #0221
 <KEY<MSG
-It's fixed firmly to the ground!<NOD<END
+¡Está firmemente sujeto al
+suelo!<NOD<END
 
 #0300
 <PRI
 <FL+0410
 <DNP0300
 <MSG
-You don't see anything...<NOD<CLR<CMU0010<GIT1005<IT+0005
-How did you get the Beast Fang?
-...<WAI0160<NOD<CLO
+No ves nada...<NOD<CLR<CMU0010<GIT1005<IT+0005
+¿Cómo conseguiste el =Colmillo
+de Bestia=? ...<WAI0160<NOD<CLO
 <RMU<END
 
 #0400
 <PRI<SOU0022<DNP0400<CMU0016
 <MSG<GIT1006
-Obtained a Life Capsule.<WAI0160<NOD<RMU<ML+0003
-Max life increased by 3.<NOD<END
-
+Obtuviste una =Cápsula de
+Energía=.<WAI0160<NOD<RMU<ML+0003
+Vida máxima aumentada en 3.<NOD<END

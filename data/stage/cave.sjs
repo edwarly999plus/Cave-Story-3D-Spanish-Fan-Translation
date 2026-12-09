@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0008<FAI0000<END
 #0091
@@ -46,19 +45,21 @@
 #0400
 <PRI<SOU0022<DNP0400<CMU0016
 <MSG<GIT1006
-Obtained a Life Capsule.<WAI0160<NOD<RMU<ML+0003
-Max life increased by 3.<NOD<END
+Obtuviste una =Cápsula de
+Energía=.<WAI0160<NOD<RMU<ML+0003
+Vida máxima aumentada en 3.<NOD<END
 
 #0410
 <PRI<SOU0022<DNP0410<FL-1801<CMU0016
 <MSG<GIT1006
-Obtained a Life Capsule.<WAI0160<NOD<RMU<ML+0004
-Max life increased by 4.<NOD<END
+Obtuviste una =Cápsula de
+Energía=.<WAI0160<NOD<RMU<ML+0004
+Vida máxima aumentada en 4.<NOD<END
 
 #0528
 <PRI<MSG<TUR
-Bridge is out... Jump!
-- The Hermit<NOD<END
+El puente está roto... ¡Salta!
+- El Ermitaño<NOD<END
 
 #1000
 <END

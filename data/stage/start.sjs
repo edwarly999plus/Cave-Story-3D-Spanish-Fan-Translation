@@ -18,17 +18,15 @@
 
 #0200
 <KEY<SKJ0005:0091<0CS<PRI<CMU0000<MSG
-Someone's transmission...<NOD<CLO<FL+0430<TRA0018:0500:0002:0000
+Desde algún lugar,
+una transmisión...<NOD<CLO<FL+0430<TRA0018:0500:0002:0000
 
 #0527
 <DNP0527<SKJ0022:0000<SK+0022
 <0CS<PRI<MS3
-Press Down on the +Control Pad
-to activate Save Points, collect
-items and enter doors.<NOD<END
+Presiona Abajo en el + Control Pad
+para activar Puntos de Guardado,
+recoger objetos y entrar a puertas.<NOD<END
 
 #1000
 <END
-
-
-
