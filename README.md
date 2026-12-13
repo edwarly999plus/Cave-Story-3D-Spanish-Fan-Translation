@@ -94,7 +94,7 @@ Para mantener la estabilidad del proyecto y evitar errores en el juego:
 * **Aprobación Manual:** Todo *Pull Request* será revisado manualmente antes de integrarse a la rama principal.
 
 #### 4. 📝 Formato de Texto
-* Máximo **45 caracteres** por línea sin cara y **29 caracteres** por línea con cara.
+* Máximo **45 caracteres** por línea sin cara y **32 caracteres** por línea con cara.
 * Máximo **3 líneas** antes del scroll automático (evita 2 o más scrolls seguidos).
 * Guarda siempre el `.sjs` en **ANSI** tras limpiar caracteres residuales.
 
