@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0000<FAI0000<END
 #0091
@@ -26,8 +25,8 @@
 
 #0500
 <DNP0500<MYD0002
-<KEY<MSG<FAC0029How quickly can you 
-defeat me?<NOD<CLO
+<KEY<MSG<FAC0029¿Qué tan rápido puedes 
+derrotarme?<NOD<CLO
 <CMU0004
 <ANP0402:0100:0900<FON0402:0016
 <BSL0900<ANP0900:0010:0000<END
@@ -62,7 +61,6 @@ defeat me?<NOD<CLO
 <KEY<FOB0000:0016
 <BOA1000<WAI0200
 <STC<CMU0041<FAO0001<PRI<MS2<TUR
-Congratulations on beating
-Sanctuary Time Trial Mode!<NOD<CLO<WAI0010<ESC
+¡Felicidades por completar el Modo
+Contrarreloj del Santuario!<NOD<CLO<WAI0010<ESC
 <TRA0091:0110:0000:0000
-

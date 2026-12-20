@@ -82,5 +82,6 @@
 #0400
 <PRI<DNP0400<SOU0022<FL+1820<CMU0016
 <MSG<GIT1006
-Obtained a Life Capsule.<WAI0160<NOD<RMU<ML+0001
-Max life increased by 1.<NOD<END
+Obtuviste una =Cápsula de
+Energía=.<WAI0160<NOD<RMU<ML+0001
+Vida máxima aumentada en 1.<NOD<END

@@ -75,7 +75,8 @@ LM#0107
 ¡¿Qué dices?!<NOD
 ¡¿Han secuestrado a Toroko?!<NOD
 ¡¡Eso es terrible!!<NOD
-¡¡Tenemos que informar a King!!!<NOD<CLO
+¡¡Tenemos que 
+avisarle a King!!!<NOD<CLO
 <MYD0000
 <ANP0111:0008:0000<WAI0208
 <ANP0111:0000:0002<WAI0010

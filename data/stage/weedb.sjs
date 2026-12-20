@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0000<FAI0000<END
 #0091
@@ -17,20 +16,20 @@
 <ANP0200:0050:0005<CMU0000<END
 #0201
 <PRI<MSG
-Red flower petals litter the floor.<NOD<END
+Pétalos de flor roja cubren
+el suelo.<NOD<END
 #0202
 <PRI<FLJ0550:0203<MSG
-You sense something...<NOD<END
+Sientes algo...<NOD<END
 #0203
 <PRI<MSG
-There's nothing there.<NOD<END
+No hay nada ahí.<NOD<END
 
 #0300
 <PRI<FLJ0550:0001<FL+0550
 <SOU0022<CNP0300:0021:0000
 <MSG
-Opened the treasure chest.<CNP0302:0046:0000<NOD<EVE0030
+Abriste el cofre del tesoro.<CNP0302:0046:0000<NOD<EVE0030
 
 #0302
 <PRI<DNP0302<CMU0004<CNP0200:0115:0002<ANP0200:0030:0002<END
-

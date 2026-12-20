@@ -1,4 +1,3 @@
- 
 #0090
 <MNA<FAI0000<END
 #0091
@@ -112,55 +111,61 @@
 <PRI<FLJ1551:0001<FL+1551
 <SOU0022<CNP0390:0021:0000
 <MSG
-Opened the treasure chest.<NOD<CLR<EVE0400
+Abriste el cofre del tesoro.<NOD<CLR<EVE0400
 #0400
 <PRI<FLJ0202:0402<FLJ0201:0401<FL+0201<GIT0005<AM+0005:0100
-<CMU0010Obtained the Missile Launcher.<WAI0160<NOD<RMU<CLR
-The Missile Launcher is a powerful
-weapon, but it has limited ammo.<NOD
-Collect additional ammunition
-from fallen enemies.<NOD<END
+<CMU0010Obtuviste el =Lanzamisiles=.<WAI0160<NOD<RMU<CLR
+El =Lanzamisiles= es un arma
+poderosa, pero tiene munición
+limitada.<NOD
+Recoge munición adicional de
+enemigos caídos.<NOD<END
 #0401
 <PRI<AM+0005:0032
 <MSG
-<GIT0006Max missiles increased by <NUM0000.<NOD<END
+<GIT0006Misiles máximos aumentados
+en <NUM0000>.<NOD<END
 #0402
 <PRI<AM+0010:0024
 <MSG
-<GIT0011Max missiles increased by <NUM0000.<NOD<END
+<GIT0011Misiles máximos aumentados
+en <NUM0000>.<NOD<END
 
 #0410
 <PRI<DNP0410<SOU0022<FL+1814<CMU0016
 <MSG<GIT1006
-Obtained a Life Capsule.<WAI0160<NOD<RMU<ML+0005
-Max life increased by 5.<NOD<END
+Obtuviste una =Cápsula de
+Energía=.<WAI0160<NOD<RMU<ML+0005
+Vida máxima aumentada en 5.<NOD<END
 
 #0900
 <DNP0900<SKJ0024:0000<SK+0024
 <0CS<PRI<MS3
-Driven insane by his punishment,
-Ballos was confined to the floating
-island in the sky by his sister, Jenka.<NOD
-That was all she could do.<NOD
-For Jenka, killing her own younger
-brother would be impossible.<NOD<0CE<END
+Enloquecido por su castigo,
+Ballos fue confinado a la isla
+flotante en el cielo por su
+hermana, Jenka.<NOD
+Eso fue todo lo que pudo hacer.<NOD
+Para Jenka, matar a su propio
+hermano menor sería imposible.<NOD<0CE<END
 
 
 #0901
 <DNP0901<SKJ0025:0000<SK+0025
 <0CS<PRI<MS3
-Jenka's witch daughter, Misery,
-is to blame for the Demon Crown...<NOD
-She forced Ballos to create it.<NOD
-Because of this offense, she was
-cursed by the Crown, compelled to
-obey whoever possesses it.<NOD
-The curse can be lifted if the Demon
-Crown is destroyed.<NOD<CLR
-However...<NOD<0CE<END
+La hija bruja de Jenka, Misery,
+es la culpable de la Corona
+Demoníaca...<NOD
+Ella obligó a Ballos a crearla.<NOD
+Por esta ofensa, fue maldita por
+la Corona, obligada a obedecer
+a quien la posea.<NOD
+La maldición puede romperse si
+la Corona Demoníaca es
+destruida.<NOD<CLR
+Sin embargo...<NOD<0CE<END
 
 #1000
 <BOA0500<CMU0000<FL-1550<END
 #1001
 #1002
-

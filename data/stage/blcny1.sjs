@@ -30,20 +30,21 @@
 
 #0130
 <PRI<MSG
-Is this the helicopter Sue arrived in on?<NOD<END
+¿Es este el helicóptero en el que
+llegó Sue?<NOD<END
 
 #0199
 <PRI<MSG
-Thank you for all the hard work.<NOD<END
+Gracias por todo el arduo trabajo.<NOD<END
 <FAO0004Fin.<NOD<CLO<CMU0033<CRE<WAI9999<END
 
 #0200
 <KEY<MYD0000<DNP0200<WAS<MSG
-You'll fall beyond this point!<NOD<END
+¡Caerás más allá de este punto!<NOD<END
 
 #0201
 <PRI<MSG<TUR
-               End of the road!<NOD<END
+               ¡Fin del camino!<NOD<END
 
 #0210
 <PRI<FLJ1191:0211<FLJ1192:0212
@@ -56,5 +57,6 @@ You'll fall beyond this point!<NOD<END
 #0300
 <PRI<DNP0300<SOU0022<FL+1816<CMU0016
 <MSG<GIT1006
-Obtained a Life Capsule.<WAI0160<NOD<RMU<ML+0004
-Max life increased by 4.<NOD<END
+Obtuviste una =Cápsula de
+Energía=.<WAI0160<NOD<RMU<ML+0004
+Vida máxima aumentada en 4.<NOD<END

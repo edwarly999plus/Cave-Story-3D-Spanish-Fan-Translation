@@ -1,4 +1,3 @@
-
 #0090
 <MNA<FAI0000<END
 #0091
@@ -27,12 +26,13 @@
 #0900
 <DNP0900
 <0CS<KEY<MYD0002<MSG
-Please kill my master.<NOD
-Doing so will liberate Misery from her
-eternal curse.<NOD<CLR
-This is the only way that a recurrence
-of the tragedy can be stopped.<NOD<CLR
-My master's name is Ballos.<NOD<CLR
-He is a man who cannot die...
-His magic is beyond any control.<NOD<ANP0201:0010:0000<FL+1620<0CE<END
-
+Por favor, mata a mi amo.<NOD
+Hacerlo liberará a Misery de
+su maldición eterna.<NOD<CLR
+Esta es la única forma de detener 
+la repetición de la tragedia.<NOD<CLR
+El nombre de mi amo es
+Ballos.<NOD<CLR
+Es un hombre que no puede morir...
+Su magia está más allá de
+su control.<NOD<ANP0201:0010:0000<FL+1620<0CE<END

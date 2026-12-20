@@ -20,7 +20,7 @@
 #0200
 <KEY<FL+1000<FL+1025<FL+1038<MYD0002<WAI0050
 <ANP0400:0010:0000<MSG
-Ooouuwaah!<NOD<CLO
+¡Ooouuwaah!<NOD<CLO
 <ANP0400:0020:0000<WAI0050<END
 
 #0400
@@ -31,64 +31,67 @@ Ooouuwaah!<NOD<CLO
 <FLJ1001:0401<FL+1001<FL+1038
 <ANP0400:0010:0000
 <MSG
-EEEEK!<MYB0002<NOD<CLR
-Don't kill me!<NOD
-I'm a human!
-I was turned into a Mimiga by magic!<NOD<CLR
-Eh?<NOD<CLR
+¡¡EEEEK!!<MYB0002<NOD<CLR
+¡No me mates!<NOD
+¡Soy humano!
+¡La magia me convirtió
+en Mimiga!<NOD<CLR
+¿Eh?<NOD<CLR
 .....<NOD<CLR<ANP0400:0000:0000<FAC0028
-You mean, you're not a
-killer robot?<NOD
-You startled me pretty badly
-by coming in so suddenly.<NOD<CLR
-Are you here to save us?<NOD<END
+¿Quieres decir que no eres
+un robot asesino?<NOD
+Me asustaste bastante al
+entrar tan de repente.<NOD<CLR
+¿Estás aquí para salvarnos?<NOD<END
 
 
 #0401
 <KEY<FL+1002
 <MSG<FAC0028
-I'm Itoh.
-I'm one of the humans who
-came to study the island.<NOD
-Misery gave me this lovely
-new Mimiga appearance.<NOD
-I could probably run away,
-but take a look at me and
-how I am now.<NOD<CLR
-I'm stuck!<NOD<CLR
-You must have climbed all the
-way up the wall from outside.<NOD
-I'm quite a capable engineer,
-but I also have an innate
-fear of heights.<NOD<CLR
+Soy Itoh.
+Soy uno de los humanos que
+vinieron a estudiar la isla.<NOD
+Misery me dio esta encantadora
+nueva apariencia Mimiga.<NOD
+Probablemente podría huir,
+pero mírame y mira cómo
+estoy ahora.<NOD<CLR
+¡Estoy atrapado!<NOD<CLR
+Debes haber subido toda la
+pared desde fuera.<NOD
+Soy un ingeniero bastante
+capaz, pero también tengo
+un miedo innato a las
+alturas.<NOD<CLR
 Uuugh...<NOD<CLR
-I shouldn't have come to
-such a place like this
-floating island.<NOD<END
+No debería haber venido a
+un lugar como esta isla
+flotante.<NOD<END
 
 #0402
 <KEY<MSG<FAC0028
-You don't need anything from
-this miserable man who
-happens to be stuck here...<NOD<END
+No necesitas nada de este
+miserable hombre que
+resulta estar atrapado aquí...<NOD<END
 
 
 #0403
 <KEY<MSG<FL+1003<FAC0028
-Itoh?<NOD
-That's me.<NOD<CLR
-What?<NOD
-Sakamoto is making a rocket?<NOD<CLR
-I had no idea she was still
-alive and well...<NOD
-She's really strong.<NOD
-Compared to her, I'm...<NOD<CLR
-All right.<NOD
-Take this.<NOD<FAC0000<GIT1027<IT+0027<CLR
-<CMU0010Obtained the Controller.<WAI0160<NOD<RMU
+¿Itoh?<NOD
+Ese soy yo.<NOD<CLR
+¿Qué?<NOD
+¿Sakamoto está construyendo
+un cohete?<NOD<CLR
+No tenía idea de que siguiera
+viva y bien...<NOD
+Es realmente fuerte.<NOD
+Comparado con ella, yo...<NOD<CLR
+Está bien.<NOD
+Toma esto.<NOD<FAC0000<GIT1027<IT+0027<CLR
+<CMU0010Obtuviste el =Controlador=.<WAI0160<NOD<RMU
 <CLR<FAC0028
-I think, perhaps, that this is
-what Sakamoto needs.<NOD<GIT0000<EVE0404
+Creo que, quizás, esto es
+lo que Sakamoto necesita.<NOD<GIT0000<EVE0404
 #0404
 <KEY<MSG<FAC0028
-Say hello to her for me.<NOD<END
+Dale saludos de mi parte.<NOD<END

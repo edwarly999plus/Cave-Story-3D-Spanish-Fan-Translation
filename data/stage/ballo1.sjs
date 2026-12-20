@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0000<FAI0000<END
 #0091
@@ -27,39 +26,38 @@
 #0500
 <DNP0500<MYD0002
 <0CS<KEY<MSG
-Welcome!<NOD<CLR
-<FAC0029I am Ballos.<NOD<CLR
-Long, long ago I allowed my
-drive for magical power to
-grow recklessly without fear<NOD 
-of enduring any retribution.<NOD<CLR
-A magic so powerful that 
-even its own master was 
-helpless to contain it...<NOD<CLR
-So furious and unstoppable
-was this force...<NOD
-...that its fire consumed the
-child who adored me,<NOD and the
-wife who loved me...<NOD<CLR
-They were swallowed by its 
-flames and suffered dearly.<NOD
-...All because of my selfish
-transgression.<NOD
-My eyes were affixed and I
-was unable to turn away from 
-the fiery horror...<NOD 
-Created with my own magic.<NOD<CLR
-I could only laugh then...<NOD<CLR
-Jenka sealed me away, with my
-magic raging more violently
-with each passing minute.<NOD<CLR
-I've waited long for this...<NOD<CLR
-For the person who will
-bring my immense magical
-fury to its end...<NOD<CLR
-Now, kill me!<NOD
-Or--<NOD<CLR
-I WILL KILL YOU!!!<NOD<CLO
+¡Bienvenido!<NOD<CLR
+<FAC0029Soy Ballos.<NOD<CLR
+Hace mucho tiempo, dejé que mi
+afán de poder mágico creciera
+sin control, sin temer castigo
+alguno.<NOD
+Una magia tan poderosa que
+ni su propio amo podía
+contenerla...<NOD<CLR
+Tan furiosa e imparable era
+esta fuerza...<NOD
+...que su fuego consumió a la
+niña que me adoraba, y a la
+esposa que me amaba...<NOD<CLR
+Las llamas las envolvieron y
+sufrieron terriblemente.<NOD
+...Todo por mi egoísta
+transgresión.<NOD
+Mis ojos estaban fijos y no
+podía apartarlos del horrible
+fuego...<NOD
+Creado con mi propia magia.<NOD<CLR
+Solo pude reír entonces...<NOD<CLR
+Jenka me encerró, mientras mi
+magia se enfurecía más
+violentamente cada minuto.<NOD<CLR
+He esperado mucho esto...<NOD<CLR
+Por la persona que pondrá fin
+a mi inmensa furia mágica...<NOD<CLR
+¡Ahora, mátame!<NOD
+O--<NOD<CLR
+¡¡¡TE MATARÉ!!!<NOD<CLO
 <0CE<CMU0004
 <ANP0402:0100:0900<FON0402:0016
 <BSL0900<ANP0900:0010:0000<END
@@ -93,4 +91,6 @@ I WILL KILL YOU!!!<NOD<CLO
 <KEY<FOB0000:0016
 <BOA1000<WAI0200
 <STC<TRA0091:0110:0000:0000
+
+
 

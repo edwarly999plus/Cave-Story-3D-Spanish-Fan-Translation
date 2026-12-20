@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0014<FAI0000<END
 #0091
@@ -17,16 +16,16 @@
 
 #0105
 <PRI<MSG
-Do you want to save?<YNJ0000<SVP<CLRGame saved.<NOD<END
+¿Quieres guardar?<YNJ0000<SVP<CLRPartida guardada.<NOD<END
 
 #0106
 <PRI<LI+1000<SOU0020<AE+<MSG
-Life refilled.<NOD<END
+Vida restaurada.<NOD<END
 
 
 #0110
 <KEY<MSG
-A cold breeze blows through...<NOD<END
+Sopla una brisa fría...<NOD<END
 
 
 #0200
@@ -39,79 +38,79 @@ A cold breeze blows through...<NOD<END
 <MSG
 Oouch...<NOD<ANP0200:0011:0002<CLR<FAC0003
 !!!<NOD<CLR
-Whoa there!<NOD
-I haven't lost yet!
-I'm gonna take it serious now!<NOD<FAC0000<CLO
+¡Epa!<NOD
+¡Aún no he perdido!
+¡Ahora me lo tomaré en serio!<NOD<FAC0000<CLO
 <WAI0050<ANP0200:0000:0002
 <MSG<FAC0001
-Huh?<WAI0050<NOD
-I got knocked out by that
-monster...<ANP0200:0000:0000<NOD<CLR
+¿Eh?<WAI0050<NOD
+Ese monstruo me noqueó...<ANP0200:0000:0000<NOD<CLR
 .....<NOD<CLR
-Did you save me?<0CE<YNJ0202<EVE0201
+¿Me salvaste?<0CE<YNJ0202<EVE0201
 #0201
 <0CS<FAC0003
-This is none of your business!<NOD<CLR
-I can take care of myself!<NOD
-I hate this island, and every
-living thing on it!<NOD<FAC0000<CLO<EVE0203
+¡Esto no es asunto tuyo!<NOD<CLR
+¡Puedo cuidarme sola!<NOD
+¡Odio esta isla y a cada
+ser vivo en ella!<NOD<FAC0000<CLO<EVE0203
 #0202
 <0CS<FAC0002
 .....<NOD<CLR
-You're no help.<NOD<FAC0000<CLO<EVE0203
+No sirves de ayuda.<NOD<FAC0000<CLO<EVE0203
 #0203
 <WAI0050<MSG<ANP0200:0005:0002<FAC0001
-Oh!<NOD<MYD0003<CLR
-This... this must be it!
-Egg Number 00!<NOD<CLR
-We can get off the island
-with this egg!<NOD<CLO<FAC0000<MYD0002
+¡Oh!<NOD<MYD0003<CLR
+¡Esto... esto debe ser!
+¡Huevo Número 00!<NOD<CLR
+¡Podemos salir de la isla
+con este huevo!<NOD<CLO<FAC0000<MYD0002
 <ANP0200:0003:0002<WAI0030
 <ANP0200:0005:0002<WAI0050
 <MSG<FAC0001
-Egg condition is normal.
-Awesome!<NOD<CLO<WAI0050<SOU0043<WAI0020<FAC0000
+La condición del huevo es
+normal. ¡Genial!<NOD<CLO<WAI0050<SOU0043<WAI0020<FAC0000
 <MSG<FAC0002
-Hmm?<NOD
-Huh, a password?<NOD<FAC0000<CLO
+¿Hmm?<NOD
+¿Eh, una contraseña?<NOD<FAC0000<CLO
 <WAI0050
 <ANP0200:0000:0000<WAI0050
 <MSG<FAC0001
-It looks like I need a
-password to hatch this egg.<NOD<CLR<FAC0002
+Parece que necesito una
+contraseña para incubar
+este huevo.<NOD<CLR<FAC0002
 Meh.<NOD<CLR
-If my big brother were here,
-he'd fix everything.<NOD<CLR
+Si mi hermano mayor estuviera
+aquí, lo arreglaría todo.<NOD<CLR
 .....<NOD<CLR<FAC0001
-There's nothing to do here,
-I guess I'm out.<NOD<CLO
+No hay nada que hacer aquí,
+supongo que me voy.<NOD<CLO
 <ANP0200:0003:0000<WAI0126
 <ANP0200:0000:0002<WAI0020
 <MSG
 Um...<MYD0000
-Are you from this island?<NOD<CLR
-You don't seem like you are.<NOD
-The letters on your cap
-aren't from here.<NOD<CLR
-Maybe you're lost?<NOD<CLR
-Fine.<NOD
-I'll let you come with me.<NOD
-We can get off this island
-together, if you want.<NOD
-But in return, you're gonna
-have to help me.<NOD<CLO
+¿Eres de esta isla?<NOD<CLR
+No pareces serlo.<NOD
+Las letras de tu gorra
+no son de aquí.<NOD<CLR
+¿Quizás estás perdido?<NOD<CLR
+Está bien.<NOD
+Te dejaré venir conmigo.<NOD
+Podemos salir de esta isla
+juntos, si quieres.<NOD
+Pero a cambio, tendrás
+que ayudarme.<NOD<CLO
 <ANP0200:0005:0002<WAI0020
 <SOU0011<ANP0100:0000:0002<WAI0020
 <ANP0100:0000:0000<DNP0200<SOU0023<0CE<END
 
 #0300
 <KEY<MSG<TUR
-Flying Dragon Egg No. 00
-Hatching preparations complete.<NOD<CLR
-Input Password:<NOD<END
+Huevo de Dragón Volador N.º 00
+Preparativos de incubación
+completos.<NOD<CLR
+Introduce la contraseña:<NOD<END
 #0300
 <PRI<FAO0004<TRA0001:0094:0005:0007
 
 
 #0400
-

@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0014<FAI0000<END
 #0091
@@ -16,8 +15,8 @@
 <KEY<SOU0011<ANP0100:0000:0002<FAO0004<TRA0049:0094:0322:0008
 
 #0110
-<KEY<FLJ0940:0111<MSGYou feel a cold wind
-blowing in...<NOD<END
+<KEY<FLJ0940:0111<MSG
+Sientes un viento frío...<NOD<END
 #0111
 <KEY<FAO0002<TRA0053:0092:0004:0165
 
@@ -27,57 +26,62 @@ blowing in...<NOD<END
 
 #0500
 <KEY<MSG
-Text appears on-screen.<NOD<CLR
-<TUR>_ INCUBATION SUCCESSFUL.<NOD<FLJ0941:0000<CLO
+Aparece texto en pantalla.<NOD<CLR
+<TUR>_ INCUBACIÓN EXITOSA.<NOD<FLJ0941:0000<CLO
 <FL+0941
 <0CS<WAI0020<CMU0000<MSG
-Who's over there?<MYD0002<NOD<CLO
+¿Quién anda ahí?<MYD0002<NOD<CLO
 <WAI0050<CNP0400:0055:0000
 <WAI0010<ANP0400:0003:0000
 <WAI0048<ANP0400:0000:0000
 <CMU0014<MSG<FAC0010
-Oh, it's you.<NOD<CLR
-I didn't know if you were
-safe or not.<NOD
-I'm the only person here.<NOD<CLR
-After you took off to Sand
-Zone we sped up preparations
-for securing an escape.<NOD<CLR
-It was then that Misery
-showed up.<NOD
-Sue was taken away...<NOD
-and Professor Booster, he
-disappeared somewhere...<NOD<CLR
+Oh, eres tú.<NOD<CLR
+No sabía si estabas a salvo
+o no.<NOD
+Soy la única persona aquí.<NOD<CLR
+Después de que te fuiste a la
+Zona Arenosa,<NOD aceleramos los
+preparativos para asegurar
+una huida.<NOD<CLR
+Fue entonces cuando apareció
+Misery.<NOD
+Se llevaron a Sue...<NOD
+y el Profesor Booster,
+desapareció en algún lugar...<NOD<CLR
 .....<NOD<CLR
-The Doctor has apparently
-acquired the flower seeds.<NOD<CLR
-But,<NOD I'm not blaming you.<NOD<ANP0400:0000:0002
-The Doctor's victory was
-certain from the moment he 
-acquired the Demon Crown.<NOD<CLR
-It's only a matter of time
-before his Mimiga army is 
-ready to attack the surface...<NOD<CLR
-If that does happen, it'll be
-futile to try to defeat the
-Doctor,<NOD even for you.<NOD<CLO<FAC0000
+Al parecer, el Doctor ha
+conseguido las semillas
+de la flor.<NOD<CLR
+Pero,<NOD no te culpo.<NOD<ANP0400:0000:0002
+La victoria del Doctor era
+segura desde el momento en
+que consiguió la Corona
+Demoníaca.<NOD<CLR
+Solo es cuestión de tiempo
+antes de que su ejército
+Mimiga esté listo para
+atacar la superficie...<NOD<CLR
+Si eso llega a pasar, será
+inútil intentar derrotar
+al Doctor,<NOD incluso para ti.<NOD<CLO<FAC0000>
 <WAI0010<ANP0400:0003:0002
 <WAI0016<ANP0400:0000:0002
 <MSG<FAC0010
-You have no choice but to
-run from this place...<NOD<CLR
-Anyway, an escape is
-possible, but only by using
-a Flying Dragon.<NOD
-That's why I came here all
-on my own...<NOD<CLR
-For the Flying Dragon that
-I need hatched safely.<NOD<CLO<FAC0000
+No tienes más remedio que
+huir de este lugar...<NOD<CLR
+De todos modos, la huida es
+posible, pero solo usando
+un Dragón Volador.<NOD
+Por eso vine aquí yo
+solo...<NOD<CLR
+Por el Dragón Volador que
+necesito que eclosione
+sin peligro.<NOD<CLO<FAC0000>
 <WAI0050<ANP0400:0000:0000<WAI0100
 <MSG<FAC0010
-Want to escape with me?<0CE<YNJ0501<FL+0960<CLR<ANP0400:0000:0002
-I know, it can't be helped.<NOD
-You did your best.<NOD<CLO
+¿Quieres huir conmigo?<0CE<YNJ0501<FL+0960<CLR<ANP0400:0000:0002
+Lo sé, no hay remedio.<NOD
+Hiciste lo que pudiste.<NOD<CLO>
 <WAI0010<ANP0400:0003:0002
 <WAI0031<ANP0400:0005:0002<SOU0011<CNP0110:0018:0002
 <WAI0020<CNP0400:0000:0000<FL+0940
@@ -87,26 +91,27 @@ You did your best.<NOD<CLO
 #0501
 <KEY<WAI0020<ANP0400:0000:0002
 <MSG<FAC0010
-I see...<NOD<CLO<FAC0000
+Ya veo...<NOD<CLO<FAC0000>
 <WAI0050<ANP0400:0000:0000
 <WAI0010<ANP0400:0005:0000
 <MSG<FAC0010
-Truth be told...<NOD
-There is one way you can
-change the Mimiga back into
-their original state.<NOD<CLR
-Destroy the island's core.<NOD
-But the island may collapse
-if you do destroy the core.<NOD
-Is it too dangerous a choice
-for you to make?<NOD<WAI0050<ANP0400:0000:0000<CLR
-Either way, I don't know
-where to find the core...<NOD<CLR
-If you really want to try and
-do it then I'll wait for you.<NOD<CLR
-But I may need to flee the
-island at anytime if it gets
-too dangerous for me.<NOD<CLO
+A decir verdad...<NOD
+Hay una forma de devolver
+a los Mimiga a su estado
+original.<NOD<CLR
+Destruir el núcleo de la isla.<NOD
+Pero la isla podría colapsar
+si destruyes el núcleo.<NOD
+¿Es una opción demasiado
+peligrosa para ti?<NOD<WAI0050<ANP0400:0000:0000<CLR
+De todos modos, no sé
+dónde encontrar el núcleo...<NOD<CLR
+Si de verdad quieres
+intentarlo, te esperaré.<NOD<CLR
+Pero quizás tenga que huir
+de la isla en cualquier
+momento si se vuelve
+demasiado peligroso.<NOD<CLO>
 <WAI0010<ANP0400:0003:0002
 <WAI0031<ANP0400:0005:0002<SOU0011<CNP0110:0018:0002
 <WAI0020<CNP0400:0000:0000<FL+0940
@@ -114,6 +119,3 @@ too dangerous for me.<NOD<CLO
 <END
 
 #0502
-
-
-

@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0008<FAI0000<END
 #0091
@@ -19,17 +18,18 @@
 
 #0200
 <KEY<FLJ1290:0201<FL+1290<MSG
-Hey.<NOD<CLR
-This is highly unusual.
-You're a soldier from the surface,
-are you not?<NOD
-Where is your blonde pal?<NOD<CLR
+Oye.<NOD<CLR
+Esto es muy inusual.
+Eres un soldado de la
+superficie, ¿no?<NOD
+¿Dónde está tu amiga rubia?<NOD<CLR
 .....<NOD<CLR
-What?
-You lost your memory?
-Heh heh...<NOD<END
+¿Qué?
+¿Perdiste la memoria?
+Je je...<NOD<END
 #0201
 <KEY<MSG
-Well, you better wander around until
-the batteries run out.<NOD<END
+Bueno, será mejor que deambules
+por ahí hasta que se agoten
+las pilas.<NOD<END
 

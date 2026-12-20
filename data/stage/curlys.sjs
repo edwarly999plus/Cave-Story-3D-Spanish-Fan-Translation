@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0000<FAI0000<END
 #0091
@@ -16,18 +15,18 @@
 
 #0400
 <KEY<SOU0105<MSG
-Arf!<NOD<FLJ0564:0401<END
+¡Guau!<NOD<FLJ0564:0401<END
 #0401
 <ITJ0014:0410<CLR
-Do you want to bring him along?<YNJ0000<CLR
-<CNP0400:0136:0000<FL+0580<GIT1014<IT+0014Picked up the Dog.<NOD<CLO
+¿Quieres llevarlo contigo?<YNJ0000<CLR
+<CNP0400:0136:0000<FL+0580<GIT1014<IT+0014Recogiste al =Perro=.<NOD<CLO
 <FL+3000<FL-3001<FL-3002<FL-3003<FL-3004
 <FL+0274<END
 #0410
-<PRI<MSGYou can't take two with you.<NOD<END
+<PRI<MSGNo puedes llevar dos
+contigo.<NOD<END
 
 #0420
 <KEY<DNP0420<MSG<GIT1035<IT+0035
-Found Curly's Panties.<NOD<END
-
-
+Encontraste los =Panties de
+Curly=.<NOD<END

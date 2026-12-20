@@ -26,12 +26,12 @@
 <FAO0004<TRA0011:0094:0042:0052
 #0101
 <PRI<MSG
-It won't open!<NOD<END
+¡No abre!<NOD<END
 #0102
 <KEY<FAO0004<TRA0011:0094:0042:0052
 #0103
 <PRI<MSG
-You can't escape!<NOD<END
+¡No puedes escapar!<NOD<END
 
 #0150
 #0151
@@ -43,16 +43,16 @@ You can't escape!<NOD<END
 <FLJ0370:0291<END
 #0291
 <FLJ0360:0000<PRI<MSG<FAC0008
-You jerk!<NOD<DNP0290<CNP1000:0063:0002<END
+¡¡Tú!!<NOD<DNP0290<CNP1000:0063:0002<END
 
 #0400
 <KEY<FL-0361<FL-0362
 <SMC<CNP0400:0012:0000<ANP0400:0020:0004<WAI0140
 <PRI<MSG<FAC0005
-I'll remember this!<NOD<FAC0000<KEY<CLO
+¡Voy a recordar esto!<NOD<FAC0000<KEY<CLO
 <WAI0100<CMU0015
 <MSG
-Defeated Balrog!<WAI0140<NOD
+¡Derrotaste a Balrog!<WAI0140<NOD
 <SOU0045<CNP0150:0001:0000<WAI0004
 <SOU0045<CNP0151:0001:0000<WAI0004
 <SOU0045<CNP0152:0001:0000<WAI0004
@@ -65,28 +65,28 @@ Defeated Balrog!<WAI0140<NOD
 #1000
 <KEY<FL+0360<FL+0361<FL+0440<FL-0326<0CS<MSG
 
-Waaaaaa!<NOD<CLR
-Oh, help me!
-Help me!<NOD<CLR
-.....<NODUh?<NOD<MYB0002<WAI0030<MYD0002<CNP1000:0060:0004<CLR<FAC0006
-You're not the Doctor?<NOD<CLR
-Oh, sorry 'bout that.<NOD
-The Doctor's such a cruel
-and evil person.<NOD
-He shows up in the village
-and kidnaps Mimiga...
-at times even killing someone.<NOD<CLR
-The Doctor--he killed my 
-older brother.<NOD<CLR
-Ah!<NOD
-That pendant!<GIT1004<NOD<CLR
-You picked it up for me?<NOD
-Sue gave it to me!<NOD<CLR
+¡Waaaaaa!<NOD<CLR
+¡Oh, ayúdenme!
+¡Ayúdenme!<NOD<CLR
+.....<NOD¿Eh?<NOD<MYB0002<WAI0030<MYD0002<CNP1000:0060:0004<CLR<FAC0006
+¿No eres el Doctor?<NOD<CLR
+Oh, perdón por eso.<NOD
+El Doctor es una persona
+muy cruel y malvada.<NOD
+Aparece en la aldea
+y secuestra Mimigas...
+a veces incluso nos mata.<NOD<CLR
+El Doctor... él mató a mi
+hermano mayor.<NOD<CLR
+¡Ah!<NOD
+¡Ese colgante!<GIT1004<NOD<CLR
+¿Lo recogiste para mí?<NOD
+¡Sue me lo dio!<NOD<CLR
 .....<NOD<CLR
-But, I don't want it anymore.<NOD
-<GIT0000King gets bent out of shape
-when Sue and I get along.<NOD
-Please keep it.<NOD<CLO
+Pero ya no lo quiero.<NOD
+<GIT0000King se molesta cuando
+Sue y yo nos llevamos bien.<NOD
+Por favor, quédatelo.<NOD<CLO
 <FAC0000<CMU0000
 <QUA0030<SOU0026
 <ANP1000:0008:0000
@@ -112,51 +112,51 @@ Please keep it.<NOD<CLO
 
 
 <MSG
-Oh Yeaaah!!<WAI0050<CNP0400:0012:0002<ANP0400:0030:0002<CLR<KEY<CMU0011<FAC0014
-I found you!<NOD<CLR<FAC0005
-It's no use hiding from me.<NOD
-I've got the nose of a
-clever Harrier!<NOD<FAC0000<CLR
-Indeed.<NOD
+¡¡Oh, sííí!!<WAI0050<CNP0400:0012:0002<ANP0400:0030:0002<CLR<KEY<CMU0011<FAC0014
+¡Te encontré!<NOD<CLR<FAC0005
+No sirve de nada esconderse
+de mí.<NOD
+¡Tengo el olfato de un
+hábil sabueso!<NOD<FAC0000<CLR
+En efecto.<NOD
 <CNP0500:0067:0002<WAI0100<ANP0500:0013:0002<WAI0050<ANP1000:0008:0000<MSG<FAC0015
-Yes, he has the nose AND 
-the brain of a dog.<NOD<CLR<FAC0005
-Misery!<NOD<CLR
-I found her first!<NOD<CLR<FAC0008
-You two, you're with the
+Sí, tiene el olfato Y
+el cerebro de un perro.<NOD<CLR<FAC0005
+¡Misery!<NOD<CLR
+¡Yo la encontré primero!<NOD<CLR<FAC0008
+¡Ustedes dos, están con el
 Doctor!!<NOD<CLR<FAC0015
 .....<NOD<CLR<FAC0016
-You must be Sue.
-The great Doctor has 
-summoned you.<NOD
-Come along with me.<NOD<CLR<FAC0006
-Huh?<NOD<CLR
-But I'm not Sue!<NOD<FAC0000<CLO
+Tú debes ser Sue.
+El gran Doctor te ha
+convocado.<NOD
+Ven conmigo.<NOD<CLR<FAC0006
+¿Eh?<NOD<CLR
+¡Pero no soy Sue!<NOD<FAC0000<CLO
 <ANP0500:0015:0002<WAI0110
 <PRI<MSG<FAC0008
-Waaaaaa!<NOD<FAC0015<CLR
+¡Waaaaaa!<NOD<FAC0015<CLR
 Balrog.<NOD
-The rest is up to you.<NOD<CLO
+El resto queda en tus manos.<NOD<CLO
 <ANP0500:0020:0002<FAC0000<CLO
 <KEY<WAI0050<MSG<FAC0008
-I'm the WRONG PERSON!<NOD<CLR
-I TOLD YOU!<NOD<FAC0000<CLO
+¡¡YO NO SOY SUE!!<NOD<CLR
+¡¡TE LO HE DICHO!!<NOD<FAC0000<CLO
 <WAI0050<DNP1000
 <FAC0005<MSG
-Not THIS again!<NOD
-I ALWAYS have to clean up!<NOD
-And I'm the one who found
-her, not Misery!<NOD<CLR
+¡No OTRA VEZ!<NOD
+¡SIEMPRE tengo que limpiar!<NOD
+¡Y fui yo quien la encontró,
+no Misery!<NOD<CLR
 .....<NOD<CLR<0CE
-So what's up?<NOD
-You want to fight me with 
-that little pea shooter?<YNJ1001<ANP0400:0030:0002<CLR
-<FAC0014Understood!<NOD<CLO
+¿Y bien? ¿Qué pasa?<NOD
+¿Quieres pelear conmigo con
+ese pequeño lanzaguisantes?<YNJ1001<ANP0400:0030:0002<CLR
+<FAC0014¡Entendido!<NOD<CLO
 <FL+0361<CMU0004<CNP0400:0068:0002<BSL0400<END
 
 #1001
 <KEY<FL-0362<FL-0361<CMU0008<MSG<FAC0005
-Huh?<NOD
-All right then, I'm gonna go
-back home.<NOD<CLO<ANP0400:0010:0002<END
-
+¿Eh?<NOD
+Está bien entonces, me voy
+a casa.<NOD<CLO<ANP0400:0010:0002<END

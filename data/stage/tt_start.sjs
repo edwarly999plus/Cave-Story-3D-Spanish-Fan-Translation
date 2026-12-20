@@ -19,45 +19,46 @@
 
 #0102
 <MSG
-Replace the Snake?<YNJ0000<FL-1006<AM-0001<CNP0151:0015:0000<EVE0103
+¿Reemplazar la =Serpiente=?<YNJ0000<FL-1006<AM-0001<CNP0151:0015:0000<EVE0103
 
 #0103
 <FL+1001<SOU0022<CNP0101:0021:0000
 <MSG
-Opened the treasure chest.<NOD<GIT0003<AM+0003:0000<CLR
-Obtained the Fireball!<NOD<FLJ1010:0159
+Abriste el cofre del tesoro.<NOD<GIT0003<AM+0003:0000<CLR
+¡Obtuviste la =Bola de Fuego=!<NOD<FLJ1010:0159
 
 <FL+1010<DNP0250<END
 
 #0111
 <KEY<FLJ1002:0001<FL+1002<SOU0022<CNP0111:0021:0000
 <MSG
-Opened the treasure chest.<NOD<GIT0009<AM+0009:0000<CLR
-Obtained the Blade!<NOD<FLJ1010:0159
+Abriste el cofre del tesoro.<NOD<GIT0009<AM+0009:0000<CLR
+¡Obtuviste la =Espada=!<NOD<FLJ1010:0159
 
 <FL+1010<DNP0250<END
 
 #0121
 <KEY<FLJ1003:0001<FL+1003<SOU0022<CNP0121:0021:0000
 <MSG
-Opened the treasure chest.<NOD<GIT0012<AM+0012:0000<CLR
-Obtained the Nemesis!<NOD<FLJ1010:0159
+Abriste el cofre del tesoro.<NOD<GIT0012<AM+0012:0000<CLR
+¡Obtuviste la =Némesis=!<NOD<FLJ1010:0159
 
 <FL+1010<DNP0250<END
 
 #0131
 <KEY<FLJ1004:0001<FL+1004<SOU0022<CNP0131:0021:0000
 <MSG
-Opened the treasure chest.<NOD<GIT0010<AM+0010:0020<CLR
-Obtained the Super Missile Launcher!<NOD<FLJ1010:0159
+Abriste el cofre del tesoro.<NOD<GIT0010<AM+0010:0020<CLR
+¡Obtuviste el =Lanzamisiles
+Súper=!<NOD<FLJ1010:0159
 
 <FL+1010<DNP0250<END
 
 #0141
 <KEY<FLJ1005:0001<FL+1005<SOU0022<CNP0141:0021:0000
 <MSG
-Opened the treasure chest.<NOD<GIT0013<AM+0013:0000<CLR
-Obtained the Spur!<NOD<FLJ1010:0159
+Abriste el cofre del tesoro.<NOD<GIT0013<AM+0013:0000<CLR
+¡Obtuviste la =Spur=!<NOD<FLJ1010:0159
 
 <FL+1010<DNP0250<END
 
@@ -66,13 +67,14 @@ Obtained the Spur!<NOD<FLJ1010:0159
 
 #0152
 <MSG
-Replace the Fireball?<YNJ0000<FL-1001<AM-0003<CNP0101:0015:0000<EVE0153
+¿Reemplazar la =Bola de
+Fuego=?<YNJ0000<FL-1001<AM-0003<CNP0101:0015:0000<EVE0153
 
 #0153
 <FL+1006<SOU0022<CNP0151:0021:0000
 <MSG
-Opened the treasure chest.<NOD<GIT0001<AM+0001:0000<CLR
-Obtained the Snake!<NOD<FLJ1010:0159
+Abriste el cofre del tesoro.<NOD<GIT0001<AM+0001:0000<CLR
+¡Obtuviste la =Serpiente=!<NOD<FLJ1010:0159
 
 <FL+1010<DNP0250<END
 
@@ -82,20 +84,23 @@ Obtained the Snake!<NOD<FLJ1010:0159
 #0161
 <PRI<SOU0022<DNP0161<CNP0162:0004:0000<CNP0163:0004:0000
 <MSG<GIT1006
-Obtained a Life Capsule!<NOD<ML+0024
-Max health increased to 27!<NOD<DNP0162<DNP0163<END
+¡Obtuviste una =Cápsula de
+Energía=!<NOD<ML+0024
+¡Vida máxima aumentada a 27!<NOD<DNP0162<DNP0163<END
 
 #0162
 <PRI<SOU0022<DNP0162<CNP0161:0004:0000<CNP0163:0004:0000
 <MSG<GIT1006
-Obtained a Life Capsule!<NOD<ML+0052
-Max health increased to 55!<NOD<DNP0161<DNP0163<END
+¡Obtuviste una =Cápsula de
+Energía=!<NOD<ML+0052
+¡Vida máxima aumentada a 55!<NOD<DNP0161<DNP0163<END
 
 #0163
 <PRI<SOU0022<DNP0163<CNP0162:0004:0000<CNP0161:0004:0000
 <MSG<GIT1006
-Obtained a Life Capsule!<NOD<ML+0097
-Max health increased to 100!<NOD<DNP0162<DNP0161<END
+¡Obtuviste una =Cápsula de
+Energía=!<NOD<ML+0097
+¡Vida máxima aumentada a 100!<NOD<DNP0162<DNP0161<END
 
 #0200
 <IT+0019<IT+0023<IT+0022<FL+0743<EQ+0036<EVE0090

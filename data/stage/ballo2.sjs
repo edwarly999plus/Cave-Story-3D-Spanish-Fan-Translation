@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0000<FAI0000<END
 #0091
@@ -23,60 +22,60 @@
 <KEY<HMC<FON0403:0016<MYD0002<CMU0000<QUA0050<FAI0001
 <WAI0150
 <MSG<FAC0025
-It stopped...<NOD<CLR<FAC0019
-The island has stopped 
-falling!<NOD<CLR
-Was the negative power 
-weakened with his defeat?<NOD<CLR<FAC0025
+Se detuvo...<NOD<CLR<FAC0019
+¡La isla ha dejado
+de caer!<NOD<CLR
+¿Se debilitó el poder
+negativo con su derrota?<NOD<CLR<FAC0025
 .....<NOD<CLR
-I don't really get it, but...
-Whatever, maybe our work
-here is finally over.<NOD<CLO<FAC0000
-<MS2<TUR     CAN'T... BREATHE...<WAI0050
+No lo entiendo bien,
+pero...
+Como sea, quizá nuestro
+trabajo aquí por fin terminó.<NOD<CLO<FAC0000
+<MS2<TUR     NO PUEDO... RESPIRAR...<WAI0050
 <MSG<FAC0025
-Wha?<NOD<CLO<FAC0000
-<WAI0100<MS2<TUR     HOT... I--HOT...
-<ANP0410:0010:0000<ANP0411:0010:0002<WAI0050     SO PAINFUL...
+¿Qué?<NOD<CLO<FAC0000
+<WAI0100<MS2<TUR     CALOR... EL-- CALOR...
+<ANP0410:0010:0000<ANP0411:0010:0002<WAI0050     QUÉ DOLOR...
 <WAI0100<PRI<MSG
 ?<WAI0050<NOD<CLO<FAC0000<KEY
 <CMU0034<WAI0100
 <ANP0400:0000:0000<WAI0020
 <ANP0401:0000:0002<WAI0080
 <PRI<MSG<FAC0025
-The wall!!!<NOD<CLO<FAC0000<KEY
+¡¡¡La pared!!!<NOD<CLO<FAC0000<KEY
 <WAI0100
 <ANP0400:0000:0002<WAI0020
 <ANP0401:0070:0002<WAI0032
 <ANP0401:0000:0000<WAI0020
-<MS2<TUR          HELP...<WAI0050
-          CAN'T... BREATHE...<WAI0050
-          SO HOT...<WAI0050<CLR<CLO
+<MS2<TUR          AYUDA...<WAI0050
+          NO PUEDO... RESPIRAR...<WAI0050
+          QUÉ CALOR...<WAI0050<CLR<CLO
 <PRI<MSG<FAC0025
-We're both going to be 
-crushed in here!<NOD<CLO<KEY<WAI0050
+¡Ambos seremos
+aplastados aquí
+dentro!<NOD<CLO<KEY<WAI0050
 <PRI<FAC0000<MS3
-Hey!<NOD<CLO
+¡Oye!<NOD<CLO
 <KEY<CNP0402:0009:0000<WAI0150
 <PRI<MSG<FAC0005
-There you are!
-Just like Misery said.<NOD<CLR
-<FAC0019You came here to save us!<NOD<CLR<FAC0005
-Hold on tight!!<NOD<CLO<FAC0000
+¡Ahí estás!
+Tal como dijo Misery.<NOD<CLR
+<FAC0019¡Viniste a salvarnos!<NOD<CLR<FAC0005
+¡Agárrate fuerte!<NOD<CLO<FAC0000
 <KEY
 <ANP0401:0020:0000<WAI0010
 <ANP0400:0080:0002<WAI0002
 <PRI<MSG<FAC0005
-Here we go!<NOD<CLO<FAC0000
+¡Allá vamos!<NOD<CLO<FAC0000
 <KEY<FON0402:0016
 <CNP0402:0012:0002<WAI0002
 <ANP0402:0100:0002<WAI0100
 <FMU<MSG<TUR
-Waaaaaaaaaaaah!!<WAI0100<CLO<WAI0050<FMU<FAO0001
+¡Waaaaaaaaaaaah!!<WAI0100<CLO<WAI0050<FMU<FAO0001
 <WAI0050<PRI<CMU0000
 <MSG<FAC0025
-How is your head?<NOD<CLR
-<FAC0023A little beat up...<NOD
+¿Cómo está tu cabeza?<NOD<CLR
+<FAC0023Un poco magullada...<NOD
 <ENT0001<TRA0071:0120:0000:0000
 <END
-
-

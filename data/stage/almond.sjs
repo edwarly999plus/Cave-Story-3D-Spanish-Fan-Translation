@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0023<FAI0000<END
 #0091
@@ -22,7 +21,7 @@
 
 #0101
 <KEY<MSG
-It won't open...<NOD<END
+No se abre...<NOD<END
 
 #0200
 <KEY
@@ -30,8 +29,8 @@ It won't open...<NOD<END
 <FLJ0824:0203
 <FLJ0823:0202
 <FLJ0821:0201<MSG
->_ OPEN BLAST DOOR?<YNJ0000<CLR
->_ OPENING BLAST DOOR.<NOD<CLO<MYD0000
+>_ ¿ABRIR PUERTA BLINDADA?<YNJ0000<CLR
+>_ ABRIENDO PUERTA BLINDADA.<NOD<CLO<MYD0000
 <WAI0030<ANP0250:0010:0001<WAI0010<ANP0300:0001:0002
 <WAI0022<ANP0251:0010:0001<ANP0300:0003:0002
 <WAI0032<ANP0252:0010:0001
@@ -43,55 +42,55 @@ It won't open...<NOD<END
 <CNP0301:0117:0000
 <ANP0301:0021:0002
 <FL-0820<FL+0821<FL+0822<MSG
->_ BLAST DOOR NO.4 CURRENTLY 
-MALFUNCTIONING.<NOD<END
+>_ PUERTA BLINDADA N.º 4 ACTUALMENTE
+FUERA DE SERVICIO.<NOD<END
 #0201
 <KEY<MSG
->_ BLAST DOOR NO.4 CURRENTLY 
-MALFUNCTIONING.<NOD<END
+>_ PUERTA BLINDADA N.º 4 ACTUALMENTE
+FUERA DE SERVICIO.<NOD<END
 #0202
 <KEY<MSG
->_ LOWER LIFT?<YNJ0000<CLR<FL+0824
->_ LOWERING LIFT.<NOD<CLO<FON0257:0016
+>_ ¿BAJAR ASCENSOR?<YNJ0000<CLR<FL+0824
+>_ BAJANDO ASCENSOR.<NOD<CLO<FON0257:0016
 <WAI0050
 <ANP0257:0010:0003<WAI0192<ANP0257:0000:0000
 <WAI0050<FOM0016
 <MSG
->_ LIFT LOWERED.<NOD<END
+>_ ASCENSOR BAJADO.<NOD<END
 #0203
 <KEY<MSG
->_ LIFT IS LOWERED.<NOD<END
+>_ EL ASCENSOR ESTÁ BAJADO.<NOD<END
 #0204
 <KEY<MSG
 >_ ERROR.<NOD<END
 
 #0210
 <KEY<FLJ0830:0212<FLJ0825:0211<MSG
->_ OPEN BLAST DOOR?<YNJ0000<CLR<FL+0825
->_ OPENING BLAST DOOR.<NOD<CLO<FON0600:0010<WAI0040
+>_ ¿ABRIR PUERTA BLINDADA?<YNJ0000<CLR<FL+0825
+>_ ABRIENDO PUERTA BLINDADA.<NOD<CLO<FON0600:0010<WAI0040
 <ANP0256:0010:0001<WAI0128<FOM0005<DNP0256
 <MSG
->_ BLAST DOOR OPENED.<NOD<END
+>_ PUERTA ABIERTA.<NOD<END
 #0211
 <KEY<MSG
->_ BLAST DOOR OPENED.<NOD<END
+>_ PUERTA ABIERTA.<NOD<END
 #0212
 <KEY<MSG
 >_ ERROR.<NOD<END
 
 #0240
 <PRI<FLJ0828:0241<MSG
-There's something wrapped around a
-broken robot's arm.<NOD<CLR
-Will you take it?<YNJ0000<CLR<GIT1030<DNP0240<IT+0030<FL+0839<CLR
-<CMU0010Obtained the Tow Rope.<WAI0160<NOD<RMU<END
+Hay algo envuelto en el brazo
+de un robot roto.<NOD<CLR
+¿Lo tomarás?<YNJ0000<CLR<GIT1030<DNP0240<IT+0030<FL+0839<CLR
+<CMU0010Obtuviste la =Cuerda de Remolque=.<WAI0160<NOD<RMU<END
 #0241
 <PRI<MSG
 ...?<NOD<END
 #0242
 <PRI<MSG
-It's wrapped up too tightly to 
-get loose.<NOD<END
+Está envuelto demasiado apretado
+para soltarlo.<NOD<END
 
 #0250
 #0251
@@ -100,9 +99,9 @@ get loose.<NOD<END
 #0254
 #0255
 <PRI<MSG
-A broken robot.<NOD
-Its exterior has sustained an
-incredible amount of damage.<NOD<END
+Un robot roto.<NOD
+Su exterior ha sufrido una
+cantidad increíble de daños.<NOD<END
 
 #0256
 
@@ -111,49 +110,49 @@ incredible amount of damage.<NOD<END
 
 #0300
 <KEY<MSG<FAC0019
-This is a strange place.<NOD
-Was it some kind of base?<NOD<END
+Este es un lugar extraño.<NOD
+¿Era algún tipo de base?<NOD<END
 #0301
 <KEY<FLJ0823:0302<MSG<FAC0025
-This blast door...
-It's only opened halfway...<NOD<CLR
-I think it must be caught
-on something...<NOD<END
+Esta puerta blindada...
+Solo está abierta a la mitad...<NOD<CLR
+Creo que debe estar atascada
+en algo...<NOD<END
 #0302
 <KEY<MSG<FAC0019
-Blast door after blast door.<NOD
-There's something behind all
-this crazy security.<NOD
-Don't you think so, too?<NOD<END
+Puerta tras puerta.<NOD
+Hay algo detrás de toda esta
+seguridad tan exagerada.<NOD
+¿Tú también lo crees?<NOD<END
 
 
 #0304
 <PRI<MSG
-I...<NOD<END
+Yo...<NOD<END
 
 #0305
 <PRI<MSG
-Out again???<NOD<END
+¿¿¿Fuera otra vez???<NOD<END
 
 #0306
 <PRI<MSG
-No reply...<NOD<ITJ0030:0307<END
+Sin respuesta...<NOD<ITJ0030:0307<END
 
 #0307
 <PRI<MSG
-She's not moving, but appears to
-still be alive.<NOD<CLR
-<GIT1030Will you use the Tow Rope?<YNJ0000<CLO<GIT0000
+No se mueve, pero parece
+seguir con vida.<NOD<CLR
+<GIT1030¿Usarás la =Cuerda de Remolque=?<YNJ0000<CLO<GIT0000
 <CNP0306:0259:0000
 <FL+0835<FL+0836<FL-0829
 <MSG
-Wrapped the Tow Rope around Curly.<NOD<END
+Envolviste la =Cuerda de Remolque= en Curly.<NOD<END
 
 #0340
 <KEY<DNP0340<WAI0010<SOU0022<WAI0010
 <MSG
-You hear the sound of something 
-breaking free...<NOD<CLO<WAI0050<ANP0253:0010:0001
+Escuchas el sonido de algo que
+se libera...<NOD<CLO<WAI0050<ANP0253:0010:0001
 <WAI0048<DNP0253
 <ANP0301:0003:0002<WAI0128
 <ANP0301:0001:0002
@@ -190,31 +189,30 @@ breaking free...<NOD<CLO<WAI0050<ANP0253:0010:0001
 <FLJ0837:0304
 <FLJ0828:0305
 <MYB0002<WAI0030<MYD0002<MSG<FAC0019
-Look!<NOD<CLR
-A soldier from the surface?<NOD
-He's been nearly destroyed.<NOD<CLO<FAC0000
+¡Mira!<NOD<CLR
+¿Un soldado de la superficie?<NOD
+Está casi destruido.<NOD<CLO<FAC0000
 <FON0254:0016<ANP0450:0001:0000
 <WAI0040
 <MSG<FAC0025
-There are others like this one
-all over the place.<NOD
-Who did this?<NOD<CLR
-It couldn't have been a Mimiga.
-How could this happen?<NOD<CLO
+Hay otros como este por
+todas partes.<NOD
+¿Quién hizo esto?<NOD<CLR
+No pudo haber sido un Mimiga.
+¿Cómo pudo pasar esto?<NOD<CLO
 <CMU0000<ANP0255:0020:0000<WAI0020<FOM0016
 <ANP0450:0001:0002<MSG
 <FAC0025!!!<WAI0050<CLO<FAC0000
 <WAI0030<ANP0450:0001:0002<MSG
-<FAC0019It's still functional!<NOD<CLR
-<FAC0024...ReBOot..ing...<NOD<CLR
-TEAM 9 TERMINATED.<NOD
-UNABLE TO ELIMINATE 
-THE TARGET.<NOD<CLR
-DESTRUCTION OF TARGET IS
-IMPOSSIBLE WITH CURRENTLY 
-EQUIPPED FIREPOWER.<NOD<CLR
-RETREAT!<NOD
-RETREAT!!<NOD<CLO
+<FAC0019¡Sigue funcionando!<NOD<CLR
+<FAC0024...ReIniCio...<NOD<CLR
+EQUIPO 9 ELIMINADO.<NOD
+IMPOSIBLE ELIMINAR EL OBJETIVO.<NOD<CLR
+DESTRUIR EL OBJETIVO ES
+IMPOSIBLE CON EL ARMAMENTO
+ACTUAL.<NOD<CLR
+¡RETIRADA!<NOD
+¡¡RETIRADA!!<NOD<CLO
 <FON0258:0016<FL+0828<FL-0824<MNP0257:0007:0018:0000
 <CMP0040:0015:0030<CMP0040:0016:0030
 <CNP0258:0184:0000
@@ -242,39 +240,38 @@ RETREAT!!<NOD<CLO
 <CNP0450:0117:0004
 <0CS<WAI00100
 <MSG<FAC0019
-You did it!?!<WAI0100<NOD<CLO<FAC0000
+¡¿Lo hiciste?!<WAI0100<NOD<CLO<FAC0000
 <FON0401:0016<CNP0400:0067:0002<WAI0050
 <MSG<FAC0026
-Aah!<NOD<CLR
-How!?!<NOD<CLR<FAC0019
-Hey!<NOD<CLR
-That's the same witch who 
-zapped me!<NOD<CLR
-Are those children safe!?!<NOD<CLR<FAC0016
-Shut it!<NOD<CLR
-Don't act like you're a mother!<NOD
-Do you even know what this
-thing is!?!<NOD<CLR
-<FAC0019Huh?<NOD<CLR<FAC0016
-This is the reason why 
-I HATE ROBOTS!!!<NOD<CLR
-This is the heart of the island!<NOD<CLR
-The island will fall if THIS
-stops!!<NOD<CLR
-Do you really want to die
-along with the island?!?<NOD<CLR
-You stupid fool!!<NOD<CLO<FAC0000
+¡Aah!<NOD<CLR
+¡¿Cómo?!<NOD<CLR<FAC0019
+¡Oye!<NOD<CLR
+¡Eres es la misma bruja que
+me atacó!<NOD<CLR
+¡¿Esos niños están a salvo?!<NOD<CLR<FAC0016
+¡Cállate!<NOD<CLR
+¡No actúes como si fueras madre!<NOD
+¡¿Acaso sabes qué es esta
+cosa?!<NOD<CLR
+<FAC0019¿Eh?<NOD<CLR<FAC0016
+¡¡¡Por esto ODIO A LOS ROBOTS!!!<NOD<CLR
+¡Este es el corazón de la isla!<NOD<CLR
+¡¡La isla caerá si ESTO
+se detiene!!<NOD<CLR
+¡¿De verdad quieres morir
+junto con la isla?!?<NOD<CLR
+¡¡Estúpida necia!!<NOD<CLO<FAC0000
 <CNP0402:0139:0000<ANP0402:0040:0000<WAI0100
 <MSG<FAC0021
-MISERY!!<NOD<CLR
-What are you doing?!?
-Move the Core to the lab NOW!<NOD<CLR
-While you still have time!<NOD<CLO<FAC0000
+¡¡MISERY!!<NOD<CLR
+¡¿Qué estás haciendo?!? ¡Lleva
+el Núcleo al laboratorio AHORA!<NOD<CLR
+¡Mientras aún tengas tiempo!<NOD<CLO<FAC0000
 <ANP0400:0013:0002<WAI0050
 <CNP0400:0082:0002<WAI0020
 <ANP0400:0025:0002<FMU
 <MSG
-WUUUUUUUH!!<WAI0050<NOD<CLO
+¡¡WUUUUUUUH!!<WAI0050<NOD<CLO
 <BOA0600<WAI0030
 <ANP0400:0020:0002
 <ANP0402:0030:0000
@@ -288,7 +285,7 @@ WUUUUUUUH!!<WAI0050<NOD<CLO
 #1100
 <KEY<FL-4000<FAO0004<WAI0050
 <MSG
-Losing... consciousness...<NOD<CLO
+Perdiendo... el conocimiento...<NOD<CLO
 <DNP0450
 <FL+0830<FL-0825<FL+0829<FL-0827
 <FL+0800<FL+0801<FL+0372<FL+0411
@@ -298,11 +295,12 @@ Losing... consciousness...<NOD<CLO
 
 #1101
 <WAI0150
-<KEY<MS2Did you know, the woman named 
-Jenka had a younger brother?<NOD
-His name was Ballos.<NOD
-Like his older sister, he had magical 
-powers unlike anyone could imagine...<NOD<CLO<EVE1110
+<KEY<MS2¿Sabías que la mujer llamada Jenka
+tenía un hermano menor?<NOD
+Su nombre era Ballos.<NOD
+Como su hermana mayor, tenía
+poderes mágicos que nadie
+podría imaginar...<NOD<CLO<EVE1110
 
 #1110
 <CNP0306:0117:0002
@@ -313,7 +311,7 @@ powers unlike anyone could imagine...<NOD<CLO<EVE1110
 <DNA0183<IT+0021<EQ+0016<MSG
 ......<NOD<CLR
 ?<NOD<CLR
-You can breathe.<NOD<FAI0004<WAI0050<END
+Puedes respirar.<NOD<FAI0004<WAI0050<END
 
 
 #1200
@@ -324,4 +322,3 @@ You can breathe.<NOD<FAI0004<WAI0050<END
 #1202
 <FON1200:0016<FAI0001
 <WAI0100<FAO0001<TRA0056:1200:0069:0076
-

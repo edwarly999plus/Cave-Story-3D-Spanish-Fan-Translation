@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0008<FAI0000<END
 #0091
@@ -17,44 +16,45 @@
 <SOU0011<CNP0100:0018:0002<FAO0004<TRA0006:0094:0273:0006
 #0101
 <PRI<MSG
-It won't open!<NOD<END
+¡No abre!<NOD<END
 
 #0200
 <KEY<FLJ0501:0001<FL+0501<SOU0022<CNP0200:0021:0000
 <MSG
-Opened the treasure chest.<NOD<GIT1011<IT+0011<CLR
-<CMU0010Obtained the Gum Base.<WAI0160<NOD<CMU0000<GIT0000<CLO
+Abriste el cofre del tesoro.<NOD<GIT1011<IT+0011<CLR
+<CMU0010Obtuviste la =Goma
+Base=.<WAI0160<NOD<CMU0000<GIT0000<CLO
 <CNP0500:0067:0002<WAI0010<MYD0000<WAI0090
 <0CS<MSG<FAC0000<FAC0015
-Hey!<NOD<FAC0000<CLO
+¡Oye!<NOD<FAC0000<CLO
 <ANP0500:0013:0002<WAI0050<ANP1000:0008:0000
 <MSG<FAC0015
-You again.<NOD
-Do you remember me??<NOD<CLR
-That's right in Mimiga Village...<NOD<CLR
-I didn't notice at the time,
-but now I remember.<NOD<CLR
-Aren't you that soldier from
-the surface?<NOD<CLR
-I don't know how you were
-able to stay alive.<NOD<FAC0000<CLO
+Tú otra vez.<NOD
+¿Me recuerdas??<NOD<CLR
+Eso es, en la Aldea Mimiga...<NOD<CLR
+No me di cuenta entonces,
+pero ahora recuerdo.<NOD<CLR
+¿No eres ese soldado de la
+superficie?<NOD<CLR
+No sé cómo pudiste seguir
+con vida.<NOD<FAC0000<CLO
 <CNP0201:0009:0002<WAI0088<MYD0000<WAI0050<CMU0011
 <CNP0201:0012:0002<ANP0201:0000:0002
 <MSG<FAC0005
-Misery!<NOD<CLR
-That's the enemy!<NOD<CLR
-He might even be stronger 
-than you, Misery!<NOD<CLR<FAC0015
-Is that so?<NOD<FAC0000<CLO<WAI0020<ANP0500:0025:0000<WAI0050<ANP0201:0040:0002<MSG
+¡Misery!<NOD<CLR
+¡Ese es el enemigo!<NOD<CLR
+¡Puede que sea incluso más
+fuerte que tú, Misery!<NOD<CLR<FAC0015
+¿Ah, sí?<NOD<FAC0000<CLO<WAI0020<ANP0500:0025:0000<WAI0050<ANP0201:0040:0002<MSG
 <FAC0023!!!<NOD<CLR<FAC0015
-Well, it's a good thing this
-soldier is your job.<NOD<CLR
-<ANP0500:0020:0000<WAI0030Break him for sure this time
-then come back.<NOD<FAC0000<CLO
+Bueno, es bueno que este
+soldado sea tu trabajo.<NOD<CLR
+<ANP0500:0020:0000<WAI0030Acaba con él esta vez
+y vuelve.<NOD<FAC0000<CLO
 <ANP0201:0042:0002<BOA0020<WAI0100
 <DNP0201<BOA0010
 <MSG
-Crooooak!!<NOD<0CE<BOA0100<BSL0000<CMU0007<FL+0500<END
+¡¡Crooooak!!<NOD<0CE<BOA0100<BSL0000<CMU0007<FL+0500<END
 
 
 
@@ -65,6 +65,5 @@ Crooooak!!<NOD<0CE<BOA0100<BSL0000<CMU0007<FL+0500<END
 #1000
 <KEY<BOA0130<DNA0110<DNA0104<WAI0420<CMU0015
 <MSG
-Defeated Balrog!<WAI0140<NOD
+¡Derrotaste a Balfrog!<WAI0140<NOD
 <CMU0008<FL-0500<END
-

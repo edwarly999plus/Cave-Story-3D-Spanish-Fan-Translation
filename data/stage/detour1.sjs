@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0027<MYD0000<FAI0000<END
 #0091
@@ -31,5 +30,6 @@
 #0300
 <PRI<DNP0300<SOU0022<FL+1819<CMU0016
 <MSG<GIT1006
-Obtained a Life Capsule.<WAI0160<NOD<RMU<ML+0002
-Max life increased by 2.<NOD<END
+Obtuviste una =Cápsula de
+Energía=.<WAI0160<NOD<RMU<ML+0002
+Vida máxima aumentada en 2.<NOD<END

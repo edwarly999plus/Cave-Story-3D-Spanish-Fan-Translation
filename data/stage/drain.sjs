@@ -1,4 +1,3 @@
-
 #0090
 <MNA<FLJ0800:0095<CMU0008<FAI0000<END
 #0091
@@ -17,17 +16,17 @@
 <KEY<FLJ0800:0101<SOU0011<ANP0100:0000:0002<FAO0000<TRA0045:0090:0074:0089
 #0101
 <KEY<MSG
-It won't open.<NOD<END
+No se abre.<NOD<END
 
 #0110
 <KEY<SOU0011<ANP0110:0000:0002<FAO0002<TRA0047:0092:0004:0017
 
 #0120
 <KEY<MSG
-You hear the sound of running water
-from the other side.<NOD
-You'd be able to pass through if the
-grates weren't in the way.<NOD<END
+Oyes el sonido de agua corriendo
+desde el otro lado.<NOD
+Podrías pasar si las rejillas
+no estuvieran en el camino.<NOD<END
 #0121
 <KEY<FAO0003<TRA0048:0093:0155:0001
 <KEY<FAO0003<TRA0031:0092:0030:0008
@@ -38,14 +37,14 @@ grates weren't in the way.<NOD<END
 <ANP0300:0003:0002<WAI0016
 <ANP0300:0001:0002
 <MSG<FAC0025
-Are we still in the Labyrinth?<NOD<FAC0000<CLO
+¿Seguimos en el Laberinto?<NOD<FAC0000<CLO
 <ANP0300:0003:0002<WAI0064
 <ANP0300:0020:0002<WAI0050
 <ANP0300:0001:0000
 <MSG<FAC0025
-We can't pass through here.<NOD
-We're going to have to keep
-moving forward.<NOD<CLO
+No podemos pasar por aquí.<NOD
+Tendremos que seguir
+avanzando.<NOD<CLO
 <ANP0300:0003:0002<WAI0141
 <ANP0300:0020:0002<WAI0010
 <SOU0011<ANP0110:0000:0002<WAI0020
@@ -56,8 +55,8 @@ moving forward.<NOD<CLO
 
 #0330
 <PRI<MSG
-There's a switch.<NOD<SOU0043<CLR<MSG
-You flip it.<NOD<CLO
+Hay un interruptor.<NOD<SOU0043<CLR<MSG
+Lo accionas.<NOD<CLO
 <WAI0050
 <SOU0071
 <CMP0007:0035:0000

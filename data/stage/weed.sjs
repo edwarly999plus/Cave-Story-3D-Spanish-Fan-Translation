@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0005<FAI0000<END
 #0091
@@ -27,13 +26,14 @@
 
 #0100
 <KEY<MSG
-Teleport to Arthur's house?<FL-0227<YNJ0000<CLO
+¿Teletransportarte a la casa
+de Arthur?<FL-0227<YNJ0000<CLO
 <CNP0400:0111:0002<HMC<WAI0060<ANP0100:0001:0000
 <WAI0100<FAO0004<FLJ0219:0130<TRA0001:0099:0005:0008
 
 #0101
 <PRI<FL-0227<FLJ0212:0102<MSG
-It's locked.<NOD<END
+Está cerrada.<NOD<END
 #0102
 <PRI<SOU0011<DNP0101<FAO0004<TRA0007:0094:0015:0008
 #0103
@@ -44,10 +44,10 @@ It's locked.<NOD<END
 <FLJ0214:0106
 <ITJ0009:0105
 <MSG
-It's locked.<NOD<END
+Está cerrada.<NOD<END
 #0105
 <SOU0022<MSG<GIT1009
-Used the Rusty Key.<NOD<CLO
+Usaste la =Llave Oxidada=.<NOD<CLO
 <GIT0000<FL+0214<EVE0106
 #0106
 <PRI<SOU0011<DNP0104<FAO0004<TRA0025:0094:0016:0007
@@ -64,11 +64,12 @@ Used the Rusty Key.<NOD<CLO
 <FLJ0222:0111
 <ITJ0010:0110
 <MSG
-It seems to be locked.<NOD
-"Gum" is written on the door.<NOD<END
+Parece estar cerrada.<NOD
+"Goma" está escrito en la
+puerta.<NOD<END
 #0110
 <SOU0022<MSG<GIT1010
-Used the Gum Key.<NOD<CLO
+Usaste la =Llave de Goma=.<NOD<CLO
 <GIT0000<FL+0222<EVE0111
 #0111
 <PRI<SOU0011<DNP0109<FAO0004<TRA0028:0094:0006:0013
@@ -83,10 +84,10 @@ Used the Gum Key.<NOD<CLO
 
 #0121
 <PRI<MSG<TUR
-                 Santa's House<NOD<END
+                 Casa de Santa<NOD<END
 #0123
 <PRI<MSG<TUR
-              Power Supply Room<NOD<END
+        Sala de la Fuente de Energía<NOD<END
 
 #0130
 <KEY<FL-0329<FL-0219<MYD0002<TRA0011:0420:0024:0029
@@ -96,23 +97,27 @@ Used the Gum Key.<NOD<CLO
 #0200
 <PRI<DNP0200<FL+0210
 <CMU0010<GIT1003<IT+0003<MSG
-Obtained Santa's Key.<WAI0160<NOD<CLO
+Obtuviste la =Llave de
+Santa=.<WAI0160<NOD<CLO
 <GIT0000<RMU<END
 
 #0201
 <PRI<FLJ0228:0207<FL+0228<MSG
-Oh?<NOD<CLR
-You're a soldier from the surface?<NOD
-Hasn't the war ended already?<NOD<CLR
-No matter...<NOD<CLO<EVE0207
+¿Oh?<NOD<CLR
+¿Eres un soldado de la
+superficie?<NOD
+¿No ha terminado ya la
+guerra?<NOD<CLR
+No importa...<NOD<CLO<EVE0207
 
 
 #0202
 <ITJ0008:0204<NCJ0094:0203
 <PRI<SOU0022<CNP0202:0021:0000
 <MSG
-Opened the treasure chest.<NOD<GIT1008<IT+0008<CLR
-<CMU0010Obtained the Jellyfish Juice.<WAI0160<NOD<DNP0202<RMU<END
+Abriste el cofre del tesoro.<NOD<GIT1008<IT+0008<CLR
+<CMU0010Obtuviste el =Jugo de
+Medusa=.<WAI0160<NOD<DNP0202<RMU<END
 #0203
 <SOU0072<CNP0202:0015:0002<END
 #0204
@@ -121,27 +126,32 @@ Opened the treasure chest.<NOD<GIT1008<IT+0008<CLR
 #0205
 <FLJ0481:0206
 <PRI<MSG
-The fans have have been stopped.<NOD
-Someone turned off the power.<NOD
-If you want to turn them back on,
-look for the Power Supply Room.<NOD<END
+Los ventiladores se han
+detenido.<NOD
+Alguien cortó la energía.<NOD
+Si quieres volver a encenderlos,
+busca la Sala de la Fuente de
+Energía.<NOD<END>
 #0206
 <PRI<MSG
-So, let me tell you something.<NOD<CLR
-If you hold down the jump button
-while being propelled by a fan,<NOD
-you'll go even higher.<NOD<END
+Entonces, déjame decirte algo.<NOD<CLR
+Si mantienes pulsado el botón
+de salto mientras un ventilador
+te impulsa,<NOD
+subirás aún más alto.<NOD<END>
 
 #0207
 <PRI<MSG
-If you want to venture any further,
-be mindful of those big blue critters.<NOD
-They'll try to crush you.<NOD<END
+Si quieres aventurarte más
+allá, ten cuidado con esas
+grandes criaturas azules.<NOD
+Intentarán aplastarte.<NOD<END>
 
 #0210
 <PRI<MSG
-That bike Kazuma was riding looks like
-it has had better days.<NOD<END
+Esa moto que Kazuma conducía
+parece haber conocido días
+mejores.<NOD<END>
 
 #0220
 <ITJ0013:0250
@@ -149,7 +159,7 @@ it has had better days.<NOD<END
 <FLJ0484:0239
 <FLJ0215:0234
 <PRI<MSG
-It won't open...<NOD<CLO
+No abre...<NOD<CLO
 <CNP0230:0106:0000<MYD0002<END
 #0230
 <FLJ0221:0237
@@ -158,75 +168,83 @@ It won't open...<NOD<CLO
 <FLJ0216:0233
 <FLJ0215:0232
 <PRI<MSG
-There's someone in that crevice...<NOD<CLR
-Hey, you! Boy!<NOD<CLR
-I need to get out of here.<NOD
-Would you, um, please help me?
+Hay alguien en esa grieta...<NOD<CLR
+¡Oye, tú! ¡Joven!<NOD<CLR
+Necesito salir de aquí.<NOD
+¿Podrías, um, ayudarme?
 <YNJ0231<CLR
-Thanks!<NOD<CLR
-Please take this.<NOD<GIT1009<IT+0009<FL+0215<CLR
-<CMU0010Obtained the Rusty Key.<WAI0160<NOD<RMU<CLR
-It was left in this room.<NOD
-Go ahead and use it, if you can.<NOD<END
+¡Gracias!<NOD<CLR
+Por favor, toma esto.<NOD<GIT1009<IT+0009<FL+0215<CLR
+<CMU0010Obtuviste la =Llave
+Oxidada=.<WAI0160<NOD<RMU<CLR
+La dejaron en esta
+habitación.<NOD
+Adelante, úsala si puedes.<NOD<END>
 #0231
 <PRI<MSG
-Oh, I see.<NOD
-What a shame...<NOD<END
+Oh, ya veo.<NOD
+Qué lástima...<NOD<END>
 #0232
 <PRI<MSG
-Please.<NOD
-Open the door.<NOD<END
+Por favor.<NOD
+Abre la puerta.<NOD<END>
 #0233
 <PRI<MSG
-Huh, what do you mean?<NOD
-It's not the right key for that door?!?<NOD
-Well, that's upsetting.<NOD<CLR
+Huh, ¿qué quieres decir?<NOD
+¡¿No es la llave correcta para
+esa puerta?!<NOD
+Bueno, eso es molesto.<NOD<CLR
 .....<NOD<FL+0223<EVE0235
 
 #0234
 <PRI<FL+0216<MSG
-There's no keyhole.<NOD
-It seems to be rusted.<NOD<END
+No hay ojo de cerradura.<NOD
+Parece estar oxidada.<NOD<END>
 #0235
 <PRI<MSG
-If there's no keyhole...
-...we'll need to break it down.<NOD
-There has to be a better way...<NOD<END
+Si no hay ojo de cerradura...
+...tendremos que derribarla.<NOD
+Tiene que haber una forma
+mejor...<NOD<END>
 
 #0236
 <PRI<MSG
-What? 
-Use a BOMB?? 
-On that door???<NOD<CLR
-I guess that's a possibility...<NOD
-So, you're looking for the materials?<NOD<CLR
+¿Qué?
+¿¿Usar una BOMBA??
+¿¿¿En esa puerta???<NOD<CLR
+Supongo que es una
+posibilidad...<NOD
+¿Así que buscas los materiales?<NOD<CLR
 .....<NOD<CLR
-Did you say gum base?<NOD
-Wait a sec--<NOD<CLO<WAI0100
+¿¿Dijiste goma base??<NOD
+Espera un momento--<NOD<CLO<WAI0100
 <MSG
-Take this.<NOD<GIT1010<IT+0010<FL+0221<CLR
-<CMU0010Obtained the Gum Key.<WAI0160<NOD<RMU<CLR
-It was hanging on the wall.
-The word "Gum" was written on it.<NOD
-I'm sure it must be related somehow.<NOD
-I'm counting on you, boy!<NOD<END
+Toma esto.<NOD<GIT1010<IT+0010<FL+0221<CLR
+<CMU0010Obtuviste la =Llave de
+Goma=.<WAI0160<NOD<RMU<CLR
+Estaba colgada en la pared.
+La palabra "Goma" estaba
+escrita en ella.<NOD
+Seguro que debe estar
+relacionada de algún modo.<NOD
+¡Cuento contigo, joven!<NOD<END>
 #0237
 <PRI<MSG
-Is that bomb ready yet?<NOD<END
+¿Ya está lista esa bomba?<NOD<END>
 
 
 #0239
 <PRI<MSG
-It's rusted as usual...<NOD<CLO
-<CNP0230:0106:0000<MYD0002<END
+Está oxidada como siempre...<NOD<CLO
+<CNP0230:0106:0000<MYD0002<END>
 #0240
 <PRI<MSG
-It's rusted as usual...<NOD<END
+Está oxidada como siempre...<NOD<END>
 
 #0250
 <PRI<FL+0521<FL+0522<IT-0013
 <MSG<GIT1013
-The Bomb has been set!<NOD<CLO
+¡La =Bomba= ha sido colocada!<NOD<CLO
 <FAO0004<TRA0018:0200:0006:0000
 
 
@@ -234,26 +252,28 @@ The Bomb has been set!<NOD<CLO
 <PRI<FLJ0218:0001<FL+0218
 <SOU0022<CNP0302:0021:0000
 <MSG
-Opened the treasure chest.<NOD<EVE0030
+Abriste el cofre del tesoro.<NOD<EVE0030
 
 #0305
 <PRI<DNP0305<SOU0022<CMU0016
 <MSG<GIT1006
-Obtained a Life Capsule.<WAI0160<NOD<RMU<ML+0005
-Max life increased by 5.<NOD<END
+Obtuviste una =Cápsula de
+Energía=.<WAI0160<NOD<RMU<ML+0005
+Vida máxima aumentada en 5.<NOD<END>
 
 #0310
 <PRI<DNP0310<SOU0022<FL+1804<CMU0016
 <MSG<GIT1006
-Obtained a Life Capsule.<WAI0160<NOD<RMU<ML+0001
-Max life increased by 1.<NOD<END
+Obtuviste una =Cápsula de
+Energía=.<WAI0160<NOD<RMU<ML+0001
+Vida máxima aumentada en 1.<NOD<END>
 
 #0400
 #0401
 
 #0450
 <PRI<MSG
-Is it some kind of bike?<NOD<END
+¿Es algún tipo de moto?<NOD<END>
 #0451
 #0452
 
@@ -262,18 +282,21 @@ Is it some kind of bike?<NOD<END
 <FLJ0211:0501
 <FL+0211
 <MSG
-Hello.<NOD<CLR
-My name is Santa.<NOD<CLR
-I went to get some water and was
-attacked by those monsters.<NOD
-So I ran back home, but I dropped
-my key on the way back.<NOD<CLR
-Now I can't get into my own home.<NOD<END
+Hola.<NOD<CLR
+Me llamo Santa.<NOD<CLR
+Fui a buscar agua y me
+atacaron esos monstruos.<NOD
+Así que corrí de vuelta a casa,
+pero se me cayó la llave por
+el camino.<NOD<CLR
+Ahora no puedo entrar en mi
+propia casa.<NOD<END>
 #0501
 <PRI<MSG
-I can't get back in without the key...
-Oh, what should I do?<NOD
-What should I do???<NOD<END
+No puedo volver a entrar sin
+la llave...
+Oh, ¿qué debería hacer?<NOD
+¿¿Qué debería hacer???<NOD<END>
 
 
 #0502
@@ -281,48 +304,49 @@ What should I do???<NOD<END
 #0503
 <KEY<FL+0212<MM0<MYD0000<WAI0030<PRI
 <MSG
-Oh!<NOD<CLR
-That's the key to my house!<NOD<IT-0003<GIT1003<CLR
-Returned Santa's Key.<NOD<GIT0000<CLR
-Thank you!<NOD<CLO
+¡Oh!<NOD<CLR
+¡Esa es la llave de mi casa!<NOD<IT-0003<GIT1003<CLR
+Devolviste la =Llave de
+Santa=.<NOD<GIT0000<CLR
+¡Gracias!<NOD<CLO>
 <KEY<ANP0500:0003:0000<FON0505:0016<WAI0176<ANP0500:0000:0002
 <SOU0011<CNP0101:0000:0000<WAI0010
 <PRI<MSG
-Please come over.<NOD
-I have something nice for you.<NOD<CLO<KEY
+Por favor, pasa.<NOD
+Tengo algo bueno para ti.<NOD<CLO<KEY
 <ANP0500:0005:0002<WAI0010<DNP0500
-<SOU0011<CNP0101:0018:0000<DNP0502<SOU0023<FOM0016<END
+<SOU0011<CNP0101:0018:0000<DNP0502<SOU0023<FOM0016<END>
 
 #0600
 <KEY<FL+0219<CMU0000<FAI0004<MYD0002
 <0CS<MSG<FAC0010
-I'm counting on you.
-Lead us to Mimiga Village!<NOD<CLO<FAC0000
+Cuento contigo.
+¡Llévanos a la Aldea Mimiga!<NOD<CLO<FAC0000>
 <ANP0452:0000:0000<WAI0010
 <MSG<FAC0018
 Kazuma.<NOD<WAI0010<ANP0451:0000:0002<CLR<FAC0010
-Yes?<NOD<CLO<FAC0000
+¿Sí?<NOD<CLO<FAC0000>
 <FAC0000<WAI0010<ANP0452:0000:0002<FON0450:0016<WAI0050
 <MSG<FAC0018
-Does that thing work?<NOD<CLO<FAC0000
+¿Eso funciona?<NOD<CLO<FAC0000>
 <ANP0451:0003:0002<WAI0040
 <ANP0452:0003:0002<WAI0040
 <ANP0451:0005:0000<WAI0036
 <ANP0452:0000:0000<WAI0050
 <ANP0451:0000:0002
 <MSG<FAC0010
-Yeah, looks like it still does.<NOD<CLO<FAC0000
+Sí, parece que todavía
+funciona.<NOD<CLO<FAC0000>
 <ANP0451:0005:0000
 <ANP0452:0005:0000<WAI0020
 <ANP0450:0010:0000<DNP0451<DNP0452<WAI0030
 <ANP0450:0020:0000<WAI0060<FOM0016<MYB0000
 <WAI0200<MSG
-It wooooooooooooon't stop!!!!!!<WAI0050<NOD<CMU0005
-<DNP0450<FL-0523<FL+0225<0CE<END
+¡¡¡Noooooooooo se detiene!!!!!!<WAI0050<NOD<CMU0005
+<DNP0450<FL-0523<FL+0225<0CE<END>
 
 
 #1200
 <KEY<ANP1200:0020:0002
 <FON1200:0016<FAI0001
 <WAI0100<FAO0001<TRA0010:1200:0050:0034
-

@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0000<FAI0000<END
 #0091
@@ -15,12 +14,12 @@
 
 #0200
 <KEY<FLJ0470:0202<ITJ0007:0201<TUR<MSG
-ID Card required to remove shield.<NOD<END
+Se requiere =Tarjeta ID= para
+quitar el escudo.<NOD<END
 #0201
 <KEY<FL+0470<MSG<GIT1007
-Inserted the ID Card.<NOD<GIT0000<CLR
-<SOU0043Shield removed.<NOD<END
+Insertaste la =Tarjeta ID=.<NOD<GIT0000<CLR
+<SOU0043Escudo bajado.<NOD<END
 #0202
 <KEY<MSG<TUR
-Shield has been removed.<NOD<END
-
+El escudo ha sido bajado.<NOD<END

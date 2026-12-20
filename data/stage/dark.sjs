@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0000<FAI0000<END
 #0091
@@ -15,12 +14,12 @@
 
 #0400
 <PRI<MSG<SOU0105
-Woof! <SOU0105Woof! <SOU0105Woof!<NOD<ITJ0014:0410<CLR
-Do you want to bring him along?<YNJ0000<CLR
-<CNP0400:0136:0000<FL+0610<GIT1014<IT+0014Picked up the Dog.<NOD<FL+0274<CLO
+¡Guau! <SOU0105¡Guau! <SOU0105¡Guau!<NOD<ITJ0014:0410<CLR
+¿Quieres llevarlo contigo?<YNJ0000<CLR
+<CNP0400:0136:0000<FL+0610<GIT1014<IT+0014Recogiste al =Perro=.<NOD<FL+0274<CLO
 <FL-3000<FL-3001<FL+3002<FL-3003<FL-3004
 <END
 #0410
 <PRI<MSG
-You can't take two with you.<NOD<END
+No puedes llevar dos contigo.<NOD<END
 
